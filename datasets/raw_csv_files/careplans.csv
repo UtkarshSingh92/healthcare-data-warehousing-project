@@ -1,0 +1,344 @@
+Id,START,STOP,PATIENT,ENCOUNTER,CODE,DESCRIPTION,REASONCODE,REASONDESCRIPTION
+5e236a28-42bb-348c-b753-5097cdbcc6ce,2007-10-24,,5e236a28-42bb-348c-3267-03ed1a052b40,5e236a28-42bb-348c-250e-a5bdea5f1d1b,134435003,Routine antenatal care (regime/therapy),,
+5e236a28-42bb-348c-ead4-45241f8d87e8,2016-05-14,,5e236a28-42bb-348c-3267-03ed1a052b40,5e236a28-42bb-348c-5a0f-7468e8a4746c,734163000,Care plan (record artifact),78275009,Obstructive sleep apnea syndrome (disorder)
+b23941a4-269e-2ac4-1af0-31ca64fa3acd,2017-09-17,2017-09-27,b23941a4-269e-2ac4-8ced-75d1ac8b1b1d,b23941a4-269e-2ac4-f3e5-f0b93d2a15b2,53950000,Respiratory therapy (procedure),,
+1290bba5-c164-4273-7bce-9984a9531937,2001-09-24,,1290bba5-c164-4273-9694-c3ce92270ef2,1290bba5-c164-4273-15e5-046e4f14a6bf,443402002,Lifestyle education regarding hypertension (procedure),59621000,Essential hypertension (disorder)
+1290bba5-c164-4273-b258-1afd05bcee85,2006-10-23,,1290bba5-c164-4273-9694-c3ce92270ef2,1290bba5-c164-4273-e456-1188f471cd76,735985000,Diabetes self management plan (record artifact),714628002,Prediabetes (finding)
+1290bba5-c164-4273-5ad6-06cf909d9d0a,2014-04-05,,1290bba5-c164-4273-9694-c3ce92270ef2,1290bba5-c164-4273-7996-994377faa289,276239002,Therapy (regime/therapy),,
+1290bba5-c164-4273-4f00-92e292c4c8fb,2024-02-19,,1290bba5-c164-4273-9694-c3ce92270ef2,1290bba5-c164-4273-25c0-795dd88231de,736285004,Hyperlipidemia clinical management plan (record artifact),55822004,Hyperlipidemia (disorder)
+3bc81e09-7091-bc59-4b9a-0ca96bddd948,2020-12-08,2020-12-08,3bc81e09-7091-bc59-a58a-39b485d9e48b,3bc81e09-7091-bc59-1679-cc6079ac6aee,736376001,Infectious disease care plan (record artifact),,
+3bc81e09-7091-bc59-bd6f-aa8b5a5ae057,2020-12-08,2020-12-29,3bc81e09-7091-bc59-a58a-39b485d9e48b,3bc81e09-7091-bc59-1679-cc6079ac6aee,736376001,Infectious disease care plan (record artifact),,
+3bc81e09-7091-bc59-3314-ef1b6e2ddfaa,2024-07-12,,3bc81e09-7091-bc59-a58a-39b485d9e48b,3bc81e09-7091-bc59-1e04-73040d2b6ad9,443402002,Lifestyle education regarding hypertension (procedure),59621000,Essential hypertension (disorder)
+d998bd61-bed8-3eb5-1879-7de6c6df14d8,2020-07-31,2021-12-17,d998bd61-bed8-3eb5-dcb5-297579cf936f,d998bd61-bed8-3eb5-c45a-739aa9e95841,53950000,Respiratory therapy (procedure),,
+d998bd61-bed8-3eb5-ef50-fdc97dad6fc3,2023-08-09,2023-10-12,d998bd61-bed8-3eb5-dcb5-297579cf936f,d998bd61-bed8-3eb5-0024-00f633e04f72,385691007,Fracture care (regime/therapy),65966004,Fracture of forearm (disorder)
+6367a5b3-1689-57b4-35ca-d89fc97d92f7,2016-08-25,2017-04-27,6367a5b3-1689-57b4-634f-693bb600e552,6367a5b3-1689-57b4-6293-a1a7451fbd09,53950000,Respiratory therapy (procedure),,
+21b4ddc5-081e-1ecd-a7d5-dd2d22d06681,2020-02-16,,21b4ddc5-081e-1ecd-3573-f2ea42677b66,21b4ddc5-081e-1ecd-ccdf-453d33dbd9e6,711282006,Skin condition care (regime/therapy),24079001,Atopic dermatitis (disorder)
+a2ff83e0-2cc0-50a4-acb6-d44d03f64910,2014-04-01,,a2ff83e0-2cc0-50a4-b008-52a1add72ced,a2ff83e0-2cc0-50a4-b88c-8636ce91ab3a,276239002,Therapy (regime/therapy),,
+21b4ddc5-081e-1ecd-137f-4a7f5bcdfc00,2020-03-03,,21b4ddc5-081e-1ecd-3573-f2ea42677b66,21b4ddc5-081e-1ecd-cd79-5815ab37007d,384758001,Self-care interventions (procedure),,
+a2ff83e0-2cc0-50a4-2dfc-d7c948169380,2021-06-25,2022-01-21,a2ff83e0-2cc0-50a4-b008-52a1add72ced,a2ff83e0-2cc0-50a4-d973-eae1fa8309f4,134435003,Routine antenatal care (regime/therapy),,
+21b4ddc5-081e-1ecd-4fbf-d08de2f72104,2026-01-04,2026-01-18,21b4ddc5-081e-1ecd-3573-f2ea42677b66,21b4ddc5-081e-1ecd-40b5-bbc59dffa400,225358003,Wound care (regime/therapy),284549007,Laceration of hand (disorder)
+a2ff83e0-2cc0-50a4-6a62-725f2facee53,2024-09-05,2024-10-04,a2ff83e0-2cc0-50a4-b008-52a1add72ced,a2ff83e0-2cc0-50a4-8d38-820d3e29a164,773513001,Physiotherapy care plan (record artifact),44465007,Sprain of ankle (disorder)
+a2ff83e0-2cc0-50a4-81c1-20339f3255a3,2025-08-06,2025-10-16,a2ff83e0-2cc0-50a4-b008-52a1add72ced,a2ff83e0-2cc0-50a4-c992-2c5159a2b6bd,47387005,Head injury rehabilitation (regime/therapy),62106007,Concussion with no loss of consciousness (disorder)
+a2ff83e0-2cc0-50a4-d2f8-994e7959b510,2025-08-15,2026-02-27,a2ff83e0-2cc0-50a4-b008-52a1add72ced,a2ff83e0-2cc0-50a4-4906-b8549c807f56,134435003,Routine antenatal care (regime/therapy),,
+d5d8b210-bca5-a9ce-8d29-e6d430a8da56,2012-05-20,,d5d8b210-bca5-a9ce-0711-3d09468bfe47,d5d8b210-bca5-a9ce-c4ce-186b6382694c,408869004,Musculoskeletal care (regime/therapy),239873007,Osteoarthritis of knee (disorder)
+d5d8b210-bca5-a9ce-45ef-5c373169a4e9,2017-05-16,2017-06-11,d5d8b210-bca5-a9ce-0711-3d09468bfe47,d5d8b210-bca5-a9ce-cd58-9451e68042e2,773513001,Physiotherapy care plan (record artifact),44465007,Sprain of ankle (disorder)
+d5d8b210-bca5-a9ce-0d0e-c992c3fd564f,2017-05-18,2018-10-24,d5d8b210-bca5-a9ce-0711-3d09468bfe47,d5d8b210-bca5-a9ce-fb3b-8ff287c7599a,53950000,Respiratory therapy (procedure),,
+d5d8b210-bca5-a9ce-e556-6f6eab464dbb,2021-11-10,,d5d8b210-bca5-a9ce-0711-3d09468bfe47,d5d8b210-bca5-a9ce-678a-1300aba4bfce,735985000,Diabetes self management plan (record artifact),714628002,Prediabetes (finding)
+bfb0d055-557b-4579-f3cf-1fd9fe5369b0,1985-04-23,,bfb0d055-557b-4579-1a3b-78cc2ead82c9,bfb0d055-557b-4579-6c55-6de38636d351,384758001,Self-care interventions (procedure),,
+df4576f2-f38f-02c0-b2d5-bc505e4382f6,2024-03-26,2024-08-05,df4576f2-f38f-02c0-b20f-6153754c41a6,df4576f2-f38f-02c0-f97d-c026db5e44a7,773513001,Physiotherapy care plan (record artifact),444448004,Injury of medial collateral ligament of knee (disorder)
+235bd53d-07f7-5874-f288-6a4dcad4aac8,2021-01-26,2023-06-08,235bd53d-07f7-5874-c952-5126acfab01e,235bd53d-07f7-5874-5247-ef16644b482d,53950000,Respiratory therapy (procedure),,
+235bd53d-07f7-5874-c7a9-e4a9b1ac1026,2025-09-14,2025-10-13,235bd53d-07f7-5874-c952-5126acfab01e,235bd53d-07f7-5874-75da-6c05cbaeeea7,773513001,Physiotherapy care plan (record artifact),70704007,Sprain of wrist (disorder)
+f84719a0-d28d-ec20-7967-5a4b895e87dc,2018-08-14,2018-08-30,f84719a0-d28d-ec20-64a8-a17992dcd9ac,f84719a0-d28d-ec20-97ce-69c21e241d7e,773513001,Physiotherapy care plan (record artifact),70704007,Sprain of wrist (disorder)
+5dd32bff-9eaf-50ef-b37f-087a6de17277,2012-10-05,,5dd32bff-9eaf-50ef-db4f-c6065be13792,5dd32bff-9eaf-50ef-188c-094bc6af4c5f,734163000,Care plan (record artifact),,
+5dd32bff-9eaf-50ef-2467-b02f4f89bc1e,2016-03-26,2016-10-29,5dd32bff-9eaf-50ef-db4f-c6065be13792,5dd32bff-9eaf-50ef-2414-446914592220,134435003,Routine antenatal care (regime/therapy),,
+5dd32bff-9eaf-50ef-b5d6-2dd366516021,2020-10-27,2020-11-15,5dd32bff-9eaf-50ef-db4f-c6065be13792,5dd32bff-9eaf-50ef-d412-85e89a85e85e,773513001,Physiotherapy care plan (record artifact),44465007,Sprain of ankle (disorder)
+5dd32bff-9eaf-50ef-29aa-839af3975edf,2020-11-07,2021-06-12,5dd32bff-9eaf-50ef-db4f-c6065be13792,5dd32bff-9eaf-50ef-3146-c73735ab9974,134435003,Routine antenatal care (regime/therapy),,
+5dd32bff-9eaf-50ef-e94a-3281b17185c0,2021-10-30,2022-06-11,5dd32bff-9eaf-50ef-db4f-c6065be13792,5dd32bff-9eaf-50ef-e171-c225112ae714,134435003,Routine antenatal care (regime/therapy),,
+5dd32bff-9eaf-50ef-e5b4-64e88d0df911,2023-12-30,2024-08-03,5dd32bff-9eaf-50ef-db4f-c6065be13792,5dd32bff-9eaf-50ef-18cf-f3704b8605d8,134435003,Routine antenatal care (regime/therapy),,
+5dd32bff-9eaf-50ef-afdc-1d810eb58eb6,2025-06-21,2026-02-14,5dd32bff-9eaf-50ef-db4f-c6065be13792,5dd32bff-9eaf-50ef-29fa-39dda5a99e31,134435003,Routine antenatal care (regime/therapy),,
+3c6d02df-84f2-f9e2-5a2a-b58bb0e6a8b3,2019-11-19,2020-06-16,3c6d02df-84f2-f9e2-8e09-852349757293,3c6d02df-84f2-f9e2-d9fd-94553e80f5dc,134435003,Routine antenatal care (regime/therapy),,
+3c6d02df-84f2-f9e2-e147-2c51f7b6630f,2020-07-08,2020-07-22,3c6d02df-84f2-f9e2-8e09-852349757293,3c6d02df-84f2-f9e2-fdde-952c770d5188,736376001,Infectious disease care plan (record artifact),,
+3c6d02df-84f2-f9e2-f145-c8480f28b8e0,2021-07-06,2022-01-18,3c6d02df-84f2-f9e2-8e09-852349757293,3c6d02df-84f2-f9e2-bfca-4544a8550714,134435003,Routine antenatal care (regime/therapy),,
+3c6d02df-84f2-f9e2-36c1-d4bc33a26a5f,2022-07-05,,3c6d02df-84f2-f9e2-8e09-852349757293,3c6d02df-84f2-f9e2-b0e7-09b432b885f4,735985000,Diabetes self management plan (record artifact),714628002,Prediabetes (finding)
+3c6d02df-84f2-f9e2-de27-8e420fed4067,2023-03-06,2025-07-08,3c6d02df-84f2-f9e2-8e09-852349757293,3c6d02df-84f2-f9e2-e47e-4e47a5f044df,53950000,Respiratory therapy (procedure),,
+3c6d02df-84f2-f9e2-779f-fd3ad257060f,2024-07-16,2025-01-28,3c6d02df-84f2-f9e2-8e09-852349757293,3c6d02df-84f2-f9e2-5a3c-7b01038e35dc,134435003,Routine antenatal care (regime/therapy),,
+0e697a7b-149b-602d-9993-6d881e1b367b,2016-03-15,2016-05-20,0e697a7b-149b-602d-af6f-7e76ca18c5d7,0e697a7b-149b-602d-45b7-c6fc8f7d7698,47387005,Head injury rehabilitation (regime/therapy),62106007,Concussion with no loss of consciousness (disorder)
+0e697a7b-149b-602d-7734-43005cb04eb3,2016-07-31,2016-11-25,0e697a7b-149b-602d-af6f-7e76ca18c5d7,0e697a7b-149b-602d-8b46-e1ea0708fb03,53950000,Respiratory therapy (procedure),,
+0e697a7b-149b-602d-1af3-c369a74eef33,2024-08-18,2024-09-13,0e697a7b-149b-602d-af6f-7e76ca18c5d7,0e697a7b-149b-602d-d781-581b2cba93a9,225358003,Wound care (regime/therapy),284551006,Laceration of foot (disorder)
+155649eb-5d3e-41ca-5dab-45438cac6936,1977-06-16,,155649eb-5d3e-41ca-5a2c-78972a1721f4,155649eb-5d3e-41ca-3e83-24cd1ad948f6,734163000,Care plan (record artifact),190905008,Cystic fibrosis (disorder)
+155649eb-5d3e-41ca-fec2-db5d2854c017,1984-05-14,,155649eb-5d3e-41ca-5a2c-78972a1721f4,155649eb-5d3e-41ca-f619-e0e1f6705676,703040004,Agreeing on diabetes care plan (procedure),,
+155649eb-5d3e-41ca-b125-586df87658be,1984-09-06,,155649eb-5d3e-41ca-5a2c-78972a1721f4,155649eb-5d3e-41ca-fb2d-9315874aabaf,735985000,Diabetes self management plan (record artifact),44054006,Diabetes mellitus type 2 (disorder)
+8c562216-cb73-0829-2003-53efa8cd62c9,1994-08-08,,8c562216-cb73-0829-2fa4-123468939df6,8c562216-cb73-0829-a37d-df5d03f61f1e,718361005,Weight management program (regime/therapy),,
+8c562216-cb73-0829-58f1-5e50ec78c72a,2011-09-19,,8c562216-cb73-0829-2fa4-123468939df6,8c562216-cb73-0829-8b52-269732e30fba,735985000,Diabetes self management plan (record artifact),714628002,Prediabetes (finding)
+8c562216-cb73-0829-3264-018d84ab46be,2014-01-27,,8c562216-cb73-0829-2fa4-123468939df6,8c562216-cb73-0829-c758-0ef2ffca2ca8,134435003,Routine antenatal care (regime/therapy),,
+8c562216-cb73-0829-40f8-de16f162a5f9,2016-04-24,2017-09-25,8c562216-cb73-0829-2fa4-123468939df6,8c562216-cb73-0829-7793-655d453c0f52,53950000,Respiratory therapy (procedure),,
+155649eb-5d3e-41ca-3394-44386fb4da89,1988-08-25,1989-04-13,155649eb-5d3e-41ca-5a2c-78972a1721f4,155649eb-5d3e-41ca-ce8b-1b4868e90eca,134435003,Routine antenatal care (regime/therapy),,
+155649eb-5d3e-41ca-6ce4-fe8f02ce8f5d,1989-09-14,1990-04-12,155649eb-5d3e-41ca-5a2c-78972a1721f4,155649eb-5d3e-41ca-094c-ef69c5af1886,134435003,Routine antenatal care (regime/therapy),,
+155649eb-5d3e-41ca-a7bf-f6ff07d40d27,1990-08-20,1990-09-04,155649eb-5d3e-41ca-5a2c-78972a1721f4,155649eb-5d3e-41ca-16e6-fa5ac7c4b7a4,53950000,Respiratory therapy (procedure),,
+a24f1dcf-ef87-f609-51fc-4b7ff8f43b97,2015-02-22,,a24f1dcf-ef87-f609-183a-d00bcc9b7292,a24f1dcf-ef87-f609-23e1-3f6ddcb5eca2,735985000,Diabetes self management plan (record artifact),714628002,Prediabetes (finding)
+a24f1dcf-ef87-f609-9951-68ba8337c55c,2024-02-01,2024-02-08,a24f1dcf-ef87-f609-183a-d00bcc9b7292,a24f1dcf-ef87-f609-9b69-d4fdbfc4630d,53950000,Respiratory therapy (procedure),,
+7225d50f-9363-214e-a62c-bbc7c2e7b5af,2021-04-10,2021-04-10,7225d50f-9363-214e-02d6-3fdc2a246bdc,7225d50f-9363-214e-ebd8-67e02254f278,736376001,Infectious disease care plan (record artifact),,
+7225d50f-9363-214e-f77d-8672481fe056,2021-04-10,2021-05-10,7225d50f-9363-214e-02d6-3fdc2a246bdc,7225d50f-9363-214e-ebd8-67e02254f278,736376001,Infectious disease care plan (record artifact),,
+7225d50f-9363-214e-7092-de1c2b4e42c4,2023-06-03,2023-07-08,7225d50f-9363-214e-02d6-3fdc2a246bdc,7225d50f-9363-214e-e328-a1c9eb12124e,773513001,Physiotherapy care plan (record artifact),70704007,Sprain of wrist (disorder)
+7225d50f-9363-214e-b1d2-53a2de02a29b,2026-02-26,,7225d50f-9363-214e-02d6-3fdc2a246bdc,7225d50f-9363-214e-8d5d-f041d8f883e9,735985000,Diabetes self management plan (record artifact),44054006,Diabetes mellitus type 2 (disorder)
+ad37dc95-561f-9348-70c0-6f68ff71cae8,1978-12-06,,ad37dc95-561f-9348-6577-eff9b22d47c2,ad37dc95-561f-9348-7225-25f01cf77b41,384758001,Self-care interventions (procedure),,
+ad37dc95-561f-9348-2d49-2c8c6cf09d49,2012-08-04,,ad37dc95-561f-9348-6577-eff9b22d47c2,ad37dc95-561f-9348-4ec2-18b5469f544e,735985000,Diabetes self management plan (record artifact),714628002,Prediabetes (finding)
+ad37dc95-561f-9348-ebd7-cbcefcb389ac,2020-11-03,2020-11-03,ad37dc95-561f-9348-6577-eff9b22d47c2,ad37dc95-561f-9348-04e9-78a28bf3278c,736376001,Infectious disease care plan (record artifact),,
+ad37dc95-561f-9348-0735-c43a63668c99,2020-11-03,2020-12-02,ad37dc95-561f-9348-6577-eff9b22d47c2,ad37dc95-561f-9348-04e9-78a28bf3278c,736376001,Infectious disease care plan (record artifact),,
+9b5ce034-80bf-4c6b-27d4-d183974297f4,1979-07-06,,9b5ce034-80bf-4c6b-f400-3a89fc0d135b,9b5ce034-80bf-4c6b-b58c-4ddff39748b0,734163000,Care plan (record artifact),,
+9b5ce034-80bf-4c6b-1652-1ff7f9aab890,1984-06-29,,9b5ce034-80bf-4c6b-f400-3a89fc0d135b,9b5ce034-80bf-4c6b-2c25-af3ab3ff2cf5,735985000,Diabetes self management plan (record artifact),714628002,Prediabetes (finding)
+9b5ce034-80bf-4c6b-0622-841a53c2398d,1995-09-01,,9b5ce034-80bf-4c6b-f400-3a89fc0d135b,9b5ce034-80bf-4c6b-887d-845e45352a1a,736252007,Cancer care plan (record artifact),126906006,Neoplasm of prostate (disorder)
+9b5ce034-80bf-4c6b-6f9f-ed094875411c,2017-10-08,2018-01-26,9b5ce034-80bf-4c6b-f400-3a89fc0d135b,9b5ce034-80bf-4c6b-3b61-2d8602ca1409,385691007,Fracture care (regime/therapy),16114001,Fracture of ankle (disorder)
+9b5ce034-80bf-4c6b-a0f3-2573298c7309,2019-02-10,2019-02-26,9b5ce034-80bf-4c6b-f400-3a89fc0d135b,9b5ce034-80bf-4c6b-6235-835ad8491f05,225358003,Wound care (regime/therapy),283371005,Laceration of forearm (disorder)
+9b5ce034-80bf-4c6b-6d99-8a10af582641,2022-01-12,2022-01-27,9b5ce034-80bf-4c6b-f400-3a89fc0d135b,9b5ce034-80bf-4c6b-60f1-792d163c40da,773513001,Physiotherapy care plan (record artifact),70704007,Sprain of wrist (disorder)
+9b5ce034-80bf-4c6b-f2cd-856c1e58f6ac,2023-03-20,2023-05-14,9b5ce034-80bf-4c6b-f400-3a89fc0d135b,9b5ce034-80bf-4c6b-48e5-32bf41cfdd43,385691007,Fracture care (regime/therapy),16114001,Fracture of ankle (disorder)
+b09b332a-a8b1-5541-e7eb-a4b73a4b4156,2020-10-21,2020-10-21,b09b332a-a8b1-5541-6855-d6420f922505,b09b332a-a8b1-5541-bb45-829359d866a2,736376001,Infectious disease care plan (record artifact),,
+b09b332a-a8b1-5541-0b3e-d1cb2ce4d4bd,2020-10-21,2020-11-15,b09b332a-a8b1-5541-6855-d6420f922505,b09b332a-a8b1-5541-bb45-829359d866a2,736376001,Infectious disease care plan (record artifact),,
+e7fccc97-5df9-b27f-eda6-a8fe6a56b9a1,2002-04-06,,e7fccc97-5df9-b27f-8322-44fd5b624936,e7fccc97-5df9-b27f-e9b7-3e16494d5f13,735985000,Diabetes self management plan (record artifact),714628002,Prediabetes (finding)
+e7fccc97-5df9-b27f-4921-8e25a8b6440c,2010-05-01,2012-03-31,e7fccc97-5df9-b27f-8322-44fd5b624936,e7fccc97-5df9-b27f-bc61-4796e432611b,53950000,Respiratory therapy (procedure),,
+dd0de87d-2596-9c38-0641-de786ded8dff,1990-08-02,,dd0de87d-2596-9c38-a834-6f5246a48a51,dd0de87d-2596-9c38-7ef3-51b3382a0d69,736283006,Chronic obstructive pulmonary disease clinical management plan (record artifact),87433001,Pulmonary emphysema (disorder)
+dd0de87d-2596-9c38-caa7-065d118a1dab,1993-06-20,,dd0de87d-2596-9c38-a834-6f5246a48a51,dd0de87d-2596-9c38-3092-92358dd0bf22,734163000,Care plan (record artifact),,
+dd0de87d-2596-9c38-dc0f-4d0ced8aa5e2,2001-04-12,,dd0de87d-2596-9c38-a834-6f5246a48a51,dd0de87d-2596-9c38-bb47-15898744032e,134435003,Routine antenatal care (regime/therapy),,
+dd0de87d-2596-9c38-8d43-3e5df7915dc3,2011-01-06,,dd0de87d-2596-9c38-a834-6f5246a48a51,dd0de87d-2596-9c38-8620-ddfb04e7ad36,443402002,Lifestyle education regarding hypertension (procedure),59621000,Essential hypertension (disorder)
+dd0de87d-2596-9c38-9bf0-60d831d6021b,2011-05-10,,dd0de87d-2596-9c38-a834-6f5246a48a51,dd0de87d-2596-9c38-7ede-8aede5bea071,408869004,Musculoskeletal care (regime/therapy),239873007,Osteoarthritis of knee (disorder)
+dd0de87d-2596-9c38-02af-b48d1d10a1a7,2020-09-11,2020-09-26,dd0de87d-2596-9c38-a834-6f5246a48a51,dd0de87d-2596-9c38-db05-0aee41e240d4,736376001,Infectious disease care plan (record artifact),,
+1f534514-2f45-191e-da59-611b6df3fc41,2018-09-29,2018-11-18,1f534514-2f45-191e-04b4-ad9e93bdf422,1f534514-2f45-191e-9c72-750c0ba55a63,408869004,Musculoskeletal care (regime/therapy),,
+1f534514-2f45-191e-baf3-358f86bba45b,2020-01-23,2020-09-03,1f534514-2f45-191e-04b4-ad9e93bdf422,1f534514-2f45-191e-9c49-26969edd641f,134435003,Routine antenatal care (regime/therapy),,
+dd0de87d-2596-9c38-0c8a-98d6859e3a6c,2021-03-18,2021-04-10,dd0de87d-2596-9c38-a834-6f5246a48a51,dd0de87d-2596-9c38-313c-5b4a80b5b913,773513001,Physiotherapy care plan (record artifact),44465007,Sprain of ankle (disorder)
+1f534514-2f45-191e-d789-2a5168c75de7,2022-08-18,2023-04-06,1f534514-2f45-191e-04b4-ad9e93bdf422,1f534514-2f45-191e-f453-740f43f96bf6,134435003,Routine antenatal care (regime/therapy),,
+1f534514-2f45-191e-944a-ba83c5826d01,2024-05-09,,1f534514-2f45-191e-04b4-ad9e93bdf422,1f534514-2f45-191e-a252-570b4fb31805,735985000,Diabetes self management plan (record artifact),714628002,Prediabetes (finding)
+3eee4689-2d02-6ec9-ef90-6dbfccd6c108,1962-12-13,,3eee4689-2d02-6ec9-c257-42b3adfdcd70,3eee4689-2d02-6ec9-e0f6-5377b49a7124,384758001,Self-care interventions (procedure),,
+3eee4689-2d02-6ec9-ffcf-f7101cc9598f,1981-05-16,,3eee4689-2d02-6ec9-c257-42b3adfdcd70,3eee4689-2d02-6ec9-dc96-4d2b5c500581,718347000,Mental health care plan (record artifact),36923009,Major depression  single episode (disorder)
+3eee4689-2d02-6ec9-23eb-f4e9f6803331,1981-05-16,,3eee4689-2d02-6ec9-c257-42b3adfdcd70,3eee4689-2d02-6ec9-da63-4faa6ed5e43b,736254008,Psychiatry care plan (record artifact),370143000,Major depressive disorder (disorder)
+3eee4689-2d02-6ec9-b97e-5167c64d227d,1993-06-12,,3eee4689-2d02-6ec9-c257-42b3adfdcd70,3eee4689-2d02-6ec9-3847-b63ca13a1238,735985000,Diabetes self management plan (record artifact),714628002,Prediabetes (finding)
+3eee4689-2d02-6ec9-3e92-26c8dea3b03e,1995-04-15,,3eee4689-2d02-6ec9-c257-42b3adfdcd70,3eee4689-2d02-6ec9-e5e4-c22cd157aa1f,736283006,Chronic obstructive pulmonary disease clinical management plan (record artifact),185086009,Chronic obstructive bronchitis (disorder)
+3eee4689-2d02-6ec9-ea7c-ba8fc5bcd9a0,2004-01-19,2004-04-22,3eee4689-2d02-6ec9-c257-42b3adfdcd70,3eee4689-2d02-6ec9-cbe5-7e7451ecffbd,133901003,Burn care (regime/therapy),403190006,Epidermal burn of skin (disorder)
+9cefc3e8-33f8-beac-d8b5-5f7150e26c0b,2017-05-05,2017-06-21,9cefc3e8-33f8-beac-d280-fb10e474151c,9cefc3e8-33f8-beac-83ee-ad85304f2cbe,773513001,Physiotherapy care plan (record artifact),444470001,Injury of anterior cruciate ligament (disorder)
+9cefc3e8-33f8-beac-c58e-68c5af84670e,2019-08-21,2020-04-01,9cefc3e8-33f8-beac-d280-fb10e474151c,9cefc3e8-33f8-beac-f57e-7b60fb53e9b7,134435003,Routine antenatal care (regime/therapy),,
+9cefc3e8-33f8-beac-b8ee-8d1c4bbbfe9c,2021-05-19,2022-01-12,9cefc3e8-33f8-beac-d280-fb10e474151c,9cefc3e8-33f8-beac-3809-24947ee6e1a7,134435003,Routine antenatal care (regime/therapy),,
+9cefc3e8-33f8-beac-e663-193e743d221a,2023-03-13,2023-04-01,9cefc3e8-33f8-beac-d280-fb10e474151c,9cefc3e8-33f8-beac-3a9c-f6ba21b0a170,737471002,Minor surgery care management (procedure),,
+cc4e166f-53eb-f57b-8017-325efbc22fe9,1995-10-05,,cc4e166f-53eb-f57b-fb9c-72dddeeb448f,cc4e166f-53eb-f57b-8b4d-2b0bcade106b,443402002,Lifestyle education regarding hypertension (procedure),59621000,Essential hypertension (disorder)
+cc4e166f-53eb-f57b-5657-67ace3853667,2001-02-12,,cc4e166f-53eb-f57b-fb9c-72dddeeb448f,cc4e166f-53eb-f57b-6cd1-f6b426649dfe,734163000,Care plan (record artifact),,
+cc4e166f-53eb-f57b-d5f0-ea6a22c8d4ae,2012-01-05,,cc4e166f-53eb-f57b-fb9c-72dddeeb448f,cc4e166f-53eb-f57b-b0e9-f0bade9d41cb,735985000,Diabetes self management plan (record artifact),44054006,Diabetes mellitus type 2 (disorder)
+cc4e166f-53eb-f57b-a6cc-8cc589a80b34,2012-11-10,2017-03-20,cc4e166f-53eb-f57b-fb9c-72dddeeb448f,cc4e166f-53eb-f57b-f010-b7b2cfb9ef6c,408869004,Musculoskeletal care (regime/therapy),,
+cc4e166f-53eb-f57b-486d-dd3f16480fce,2026-02-11,2026-03-02,cc4e166f-53eb-f57b-fb9c-72dddeeb448f,cc4e166f-53eb-f57b-a79f-d436ad432b58,53950000,Respiratory therapy (procedure),,
+dda456b9-cd60-e91b-5933-5aaacd11fc4b,2001-08-11,,dda456b9-cd60-e91b-8a88-fd381a9e4611,dda456b9-cd60-e91b-6eab-876938cce1fc,735985000,Diabetes self management plan (record artifact),714628002,Prediabetes (finding)
+dda456b9-cd60-e91b-1c72-5de44aae99c0,2010-11-06,,dda456b9-cd60-e91b-8a88-fd381a9e4611,dda456b9-cd60-e91b-f7a9-348bbd7dbaad,736285004,Hyperlipidemia clinical management plan (record artifact),55822004,Hyperlipidemia (disorder)
+dda456b9-cd60-e91b-b607-ab83d1be2346,2018-03-09,2018-03-17,dda456b9-cd60-e91b-8a88-fd381a9e4611,dda456b9-cd60-e91b-5e9c-a8f8f9c5fc3f,53950000,Respiratory therapy (procedure),,
+d1e9c67e-e701-dbf5-0323-0f0db0d37f5b,2025-09-11,2025-10-11,d1e9c67e-e701-dbf5-aa21-bb9ae3751b97,d1e9c67e-e701-dbf5-84fa-904930cf8841,773513001,Physiotherapy care plan (record artifact),70704007,Sprain of wrist (disorder)
+047f3ed4-bdea-7cd6-1ad6-140230f39ed5,1968-03-16,,047f3ed4-bdea-7cd6-6e80-8537a3979cc6,047f3ed4-bdea-7cd6-5f2a-81d2c51ab1a3,718361005,Weight management program (regime/therapy),,
+047f3ed4-bdea-7cd6-3a9a-877aced39fdf,2012-03-31,,047f3ed4-bdea-7cd6-6e80-8537a3979cc6,047f3ed4-bdea-7cd6-1c6e-66169adfc6c7,443402002,Lifestyle education regarding hypertension (procedure),59621000,Essential hypertension (disorder)
+047f3ed4-bdea-7cd6-0075-7c430285df3a,2018-03-29,2018-05-07,047f3ed4-bdea-7cd6-6e80-8537a3979cc6,047f3ed4-bdea-7cd6-1af9-3c082204fa48,133901003,Burn care (regime/therapy),403190006,Epidermal burn of skin (disorder)
+910f9d72-b5f2-60bf-a241-3840bf5ca530,2016-06-06,2016-08-04,910f9d72-b5f2-60bf-8302-274ac5d74635,910f9d72-b5f2-60bf-05f4-e244b075574f,47387005,Head injury rehabilitation (regime/therapy),62564004,Concussion with loss of consciousness (disorder)
+910f9d72-b5f2-60bf-750c-712fafb5bfd3,2021-01-05,2021-01-12,910f9d72-b5f2-60bf-8302-274ac5d74635,910f9d72-b5f2-60bf-df14-a46e0ec3c061,53950000,Respiratory therapy (procedure),,
+9e25d332-9229-0803-1571-383cb0d8de71,2002-06-08,,9e25d332-9229-0803-ad9f-ca235142458e,9e25d332-9229-0803-664b-35c7288cf223,735985000,Diabetes self management plan (record artifact),714628002,Prediabetes (finding)
+9e25d332-9229-0803-21c8-85a76e4453d4,2010-12-28,2011-01-17,9e25d332-9229-0803-ad9f-ca235142458e,9e25d332-9229-0803-0fb1-96341966161d,225358003,Wound care (regime/therapy),284551006,Laceration of foot (disorder)
+9e25d332-9229-0803-3817-f48ebf50d108,2014-11-06,2014-12-12,9e25d332-9229-0803-ad9f-ca235142458e,9e25d332-9229-0803-d1b4-f618894cd33e,773513001,Physiotherapy care plan (record artifact),44465007,Sprain of ankle (disorder)
+9e25d332-9229-0803-a49e-25ab71fd8e54,2016-04-07,,9e25d332-9229-0803-ad9f-ca235142458e,9e25d332-9229-0803-7744-8f2880b81efe,735984001,Heart failure self management plan (record artifact),88805009,Chronic congestive heart failure (disorder)
+9e25d332-9229-0803-06e1-afbd416513fe,2016-04-04,2016-04-24,9e25d332-9229-0803-ad9f-ca235142458e,9e25d332-9229-0803-743e-d255a8f7bb06,737471002,Minor surgery care management (procedure),,
+9e25d332-9229-0803-7838-d3e3799c9600,2016-10-04,2016-10-09,9e25d332-9229-0803-ad9f-ca235142458e,9e25d332-9229-0803-987c-949626d961bf,736353004,Inpatient care plan (record artifact),88805009,Chronic congestive heart failure (disorder)
+073b376b-9659-3e78-0353-531d8f0cdc1f,2020-09-09,2025-06-25,073b376b-9659-3e78-c6a6-a08b74d710da,073b376b-9659-3e78-66b1-5bdac0973888,386522008,Overactivity/inattention behavior management (regime/therapy),,
+073b376b-9659-3e78-4003-818e15c934ed,2025-09-15,,073b376b-9659-3e78-c6a6-a08b74d710da,073b376b-9659-3e78-a781-328bc453a04f,276239002,Therapy (regime/therapy),,
+e8b56457-438e-7a2e-f619-1a0778051779,1994-08-16,,e8b56457-438e-7a2e-04ee-e0b2ec149f61,e8b56457-438e-7a2e-0cb6-0b6f2166c8e4,718361005,Weight management program (regime/therapy),,
+e8b56457-438e-7a2e-c3e5-3ad942658c69,2013-08-20,,e8b56457-438e-7a2e-04ee-e0b2ec149f61,e8b56457-438e-7a2e-04f0-38c65d10f453,735985000,Diabetes self management plan (record artifact),714628002,Prediabetes (finding)
+e8b56457-438e-7a2e-3531-0041d25ab654,2020-12-02,2020-12-15,e8b56457-438e-7a2e-04ee-e0b2ec149f61,e8b56457-438e-7a2e-885e-cbea9bf3d0e1,736376001,Infectious disease care plan (record artifact),,
+e8b56457-438e-7a2e-9638-ce9afaae60be,2026-05-12,,e8b56457-438e-7a2e-04ee-e0b2ec149f61,e8b56457-438e-7a2e-a5d5-f6199ac79c10,134435003,Routine antenatal care (regime/therapy),,
+bee08b10-0c18-396e-138b-da0d59df0390,2021-01-18,,bee08b10-0c18-396e-9f8a-03e41691509b,bee08b10-0c18-396e-00a8-10a3ac8df9d1,384758001,Self-care interventions (procedure),,
+bee08b10-0c18-396e-eff7-84ef86e8cd27,2023-11-30,2024-08-30,bee08b10-0c18-396e-9f8a-03e41691509b,bee08b10-0c18-396e-9408-fe0c7b594ce5,53950000,Respiratory therapy (procedure),,
+8fcbd58f-7e61-d74d-c21e-d5a1e31ffe0e,2006-09-21,,8fcbd58f-7e61-d74d-9b35-46d267ecbbd3,8fcbd58f-7e61-d74d-72b3-4039d9cd3935,384758001,Self-care interventions (procedure),,
+8fcbd58f-7e61-d74d-6e86-69dcc30a338c,2025-02-15,2025-09-20,8fcbd58f-7e61-d74d-9b35-46d267ecbbd3,8fcbd58f-7e61-d74d-be93-30a513f6ac49,134435003,Routine antenatal care (regime/therapy),,
+820d39a0-d304-2b9d-6545-cf0827222904,1982-02-18,,820d39a0-d304-2b9d-25a8-d705deede745,820d39a0-d304-2b9d-f429-c6f4cfd29570,384758001,Self-care interventions (procedure),,
+820d39a0-d304-2b9d-bd5c-90d5e5f89ecd,2001-07-29,,820d39a0-d304-2b9d-25a8-d705deede745,820d39a0-d304-2b9d-dd99-244d7565586a,736285004,Hyperlipidemia clinical management plan (record artifact),55822004,Hyperlipidemia (disorder)
+820d39a0-d304-2b9d-9255-98e2b6428c96,2014-04-04,,820d39a0-d304-2b9d-25a8-d705deede745,820d39a0-d304-2b9d-916a-a2d6c4acc028,276239002,Therapy (regime/therapy),,
+820d39a0-d304-2b9d-6e95-a3b114e7cdcf,2018-11-18,2018-12-06,820d39a0-d304-2b9d-25a8-d705deede745,820d39a0-d304-2b9d-65f6-6f097051b57b,225358003,Wound care (regime/therapy),283371005,Laceration of forearm (disorder)
+4f0c6acb-066b-1f8d-26fe-c6c7f2a1baca,2005-05-10,,4f0c6acb-066b-1f8d-228d-5e5a973d1fef,4f0c6acb-066b-1f8d-46c6-071548ac73f3,735985000,Diabetes self management plan (record artifact),714628002,Prediabetes (finding)
+4f0c6acb-066b-1f8d-6b35-2a3200078149,2017-03-26,2017-06-13,4f0c6acb-066b-1f8d-228d-5e5a973d1fef,4f0c6acb-066b-1f8d-b0e5-59a1c2e4f3d8,53950000,Respiratory therapy (procedure),,
+4f0c6acb-066b-1f8d-a1b0-bf5ae2c150fc,2019-09-02,2020-06-30,4f0c6acb-066b-1f8d-228d-5e5a973d1fef,4f0c6acb-066b-1f8d-edbb-97f403ed66b5,53950000,Respiratory therapy (procedure),,
+01974f36-ced2-c38e-79e1-e7c360487df4,2014-11-07,,01974f36-ced2-c38e-32c5-1b09e1fe1638,01974f36-ced2-c38e-a611-79bae760e2a0,736285004,Hyperlipidemia clinical management plan (record artifact),55822004,Hyperlipidemia (disorder)
+19e9c5a5-4114-0f95-90f5-1545d8057a5f,1980-03-05,,19e9c5a5-4114-0f95-e5e8-29cd6749d4e1,19e9c5a5-4114-0f95-95f2-fe1edaa49a71,735985000,Diabetes self management plan (record artifact),714628002,Prediabetes (finding)
+19e9c5a5-4114-0f95-71ed-d98438a0ae0b,1981-02-25,,19e9c5a5-4114-0f95-e5e8-29cd6749d4e1,19e9c5a5-4114-0f95-8788-318dbfd59429,718347000,Mental health care plan (record artifact),36923009,Major depression  single episode (disorder)
+19e9c5a5-4114-0f95-d076-1d98f059883e,2016-08-01,2017-02-08,19e9c5a5-4114-0f95-e5e8-29cd6749d4e1,19e9c5a5-4114-0f95-8297-d5e2ad7f6c2d,53950000,Respiratory therapy (procedure),,
+57b901cb-d3d2-258c-a10c-249aab6b8e5f,2017-12-23,2018-04-09,57b901cb-d3d2-258c-2773-57008eb32345,57b901cb-d3d2-258c-681c-6962692dab72,53950000,Respiratory therapy (procedure),,
+57b901cb-d3d2-258c-909f-bce323427861,2021-08-18,2021-08-31,57b901cb-d3d2-258c-2773-57008eb32345,57b901cb-d3d2-258c-0719-14afe895dfd3,736376001,Infectious disease care plan (record artifact),,
+a992fe7d-cd9b-0ace-0502-4693dc1a17e6,1951-12-29,,a992fe7d-cd9b-0ace-6e0b-f6f0b5f01fc3,a992fe7d-cd9b-0ace-f979-fe1d1fb9f48b,735985000,Diabetes self management plan (record artifact),714628002,Prediabetes (finding)
+a992fe7d-cd9b-0ace-66b0-6588f99182a4,1974-09-27,,a992fe7d-cd9b-0ace-6e0b-f6f0b5f01fc3,a992fe7d-cd9b-0ace-7048-672152a9cd6a,408869004,Musculoskeletal care (regime/therapy),239873007,Osteoarthritis of knee (disorder)
+a992fe7d-cd9b-0ace-2a6d-73a5af693d9a,1997-02-22,,a992fe7d-cd9b-0ace-6e0b-f6f0b5f01fc3,a992fe7d-cd9b-0ace-f0bd-aab736c77173,736252007,Cancer care plan (record artifact),126906006,Neoplasm of prostate (disorder)
+a992fe7d-cd9b-0ace-d3d8-44a12c074a9c,2000-03-18,,a992fe7d-cd9b-0ace-6e0b-f6f0b5f01fc3,a992fe7d-cd9b-0ace-a656-9420a58d7025,736285004,Hyperlipidemia clinical management plan (record artifact),55822004,Hyperlipidemia (disorder)
+ed1c3b46-34b9-221b-6258-bb698e6becaf,1992-08-20,,ed1c3b46-34b9-221b-cb10-682e9ed9ddbd,ed1c3b46-34b9-221b-14e1-f337cfc0ebed,735985000,Diabetes self management plan (record artifact),714628002,Prediabetes (finding)
+ed1c3b46-34b9-221b-be88-a6c7b9b3bf6c,2004-09-02,,ed1c3b46-34b9-221b-cb10-682e9ed9ddbd,ed1c3b46-34b9-221b-2bbc-df20f1da4a4d,443402002,Lifestyle education regarding hypertension (procedure),59621000,Essential hypertension (disorder)
+ed1c3b46-34b9-221b-e51b-6931c5b57db4,2008-06-18,,ed1c3b46-34b9-221b-cb10-682e9ed9ddbd,ed1c3b46-34b9-221b-5565-9aee2b852db4,734163000,Care plan (record artifact),78275009,Obstructive sleep apnea syndrome (disorder)
+ed1c3b46-34b9-221b-96d4-0c0579ac7ce9,2016-12-01,,ed1c3b46-34b9-221b-cb10-682e9ed9ddbd,ed1c3b46-34b9-221b-88e7-817f9b1d3877,736285004,Hyperlipidemia clinical management plan (record artifact),55822004,Hyperlipidemia (disorder)
+e1571870-cf37-1c6b-3a73-29d23ba0f939,2016-10-26,2016-11-05,e1571870-cf37-1c6b-c97f-c4ab9a32b172,e1571870-cf37-1c6b-ceba-3191b0e2e789,53950000,Respiratory therapy (procedure),,
+e1571870-cf37-1c6b-cc20-3e950b0f2b18,2018-12-06,2019-07-11,e1571870-cf37-1c6b-c97f-c4ab9a32b172,e1571870-cf37-1c6b-3521-4bbadc380854,134435003,Routine antenatal care (regime/therapy),,
+e1571870-cf37-1c6b-f67d-dcff5180f4f8,2020-01-16,2020-08-13,e1571870-cf37-1c6b-c97f-c4ab9a32b172,e1571870-cf37-1c6b-20ed-740f99d895f4,134435003,Routine antenatal care (regime/therapy),,
+ed1c3b46-34b9-221b-2824-4516aa62eb12,2025-10-02,2026-01-01,ed1c3b46-34b9-221b-cb10-682e9ed9ddbd,ed1c3b46-34b9-221b-8f30-688814feff81,53950000,Respiratory therapy (procedure),,
+e1571870-cf37-1c6b-c60b-28861a740d4b,2021-08-26,,e1571870-cf37-1c6b-c97f-c4ab9a32b172,e1571870-cf37-1c6b-da5b-e9d48337b3ae,735985000,Diabetes self management plan (record artifact),714628002,Prediabetes (finding)
+e1571870-cf37-1c6b-d4a0-b45c4d86d5fc,2024-05-07,2024-05-25,e1571870-cf37-1c6b-c97f-c4ab9a32b172,e1571870-cf37-1c6b-3f1e-9fa22ee3fb9c,773513001,Physiotherapy care plan (record artifact),44465007,Sprain of ankle (disorder)
+668a10b4-c005-0df3-87fd-d5fe1309e3d0,2011-05-29,,668a10b4-c005-0df3-522e-b068e0d29ea9,668a10b4-c005-0df3-2fdc-aaa45563fd28,384758001,Self-care interventions (procedure),,
+668a10b4-c005-0df3-1898-26f001dcaa48,2012-10-12,,668a10b4-c005-0df3-522e-b068e0d29ea9,668a10b4-c005-0df3-214d-89cbd430df36,711282006,Skin condition care (regime/therapy),24079001,Atopic dermatitis (disorder)
+668a10b4-c005-0df3-8cea-3d169e3ec9e9,2014-11-15,,668a10b4-c005-0df3-522e-b068e0d29ea9,668a10b4-c005-0df3-5b1c-ca72490b8fd7,699728000,Asthma self management (regime/therapy),233678006,Childhood asthma (disorder)
+668a10b4-c005-0df3-1d2d-8c651ac28d5a,2023-11-03,,668a10b4-c005-0df3-522e-b068e0d29ea9,668a10b4-c005-0df3-c606-3b7787608756,170836005,Allergic disorder monitoring (regime/therapy),,
+c95c96d5-ac6e-6ab6-ef62-e6ebae4900d8,2008-10-22,,c95c96d5-ac6e-6ab6-143b-6da3e3923f39,c95c96d5-ac6e-6ab6-6c19-1d0681a040c9,735985000,Diabetes self management plan (record artifact),714628002,Prediabetes (finding)
+c95c96d5-ac6e-6ab6-4898-e021f7cb7b09,2014-03-21,,c95c96d5-ac6e-6ab6-143b-6da3e3923f39,c95c96d5-ac6e-6ab6-4368-28b49df3facc,276239002,Therapy (regime/therapy),,
+c95c96d5-ac6e-6ab6-2fb9-aa89dddeee8a,2019-06-28,2019-07-22,c95c96d5-ac6e-6ab6-143b-6da3e3923f39,c95c96d5-ac6e-6ab6-2194-1900024c4d99,225358003,Wound care (regime/therapy),283385000,Laceration of thigh (disorder)
+c95c96d5-ac6e-6ab6-40ff-a5ac4f6e220d,2023-05-24,,c95c96d5-ac6e-6ab6-143b-6da3e3923f39,c95c96d5-ac6e-6ab6-58b2-4273f8015dbd,443402002,Lifestyle education regarding hypertension (procedure),59621000,Essential hypertension (disorder)
+671064b5-039b-51a8-cae5-fbd2ba47092a,2016-12-17,2017-03-30,671064b5-039b-51a8-7e40-8e6baa0a7e35,671064b5-039b-51a8-bf76-e83bdc90efac,385691007,Fracture care (regime/therapy),65966004,Fracture of forearm (disorder)
+671064b5-039b-51a8-cc93-529e309c357c,2019-12-01,2020-10-03,671064b5-039b-51a8-7e40-8e6baa0a7e35,671064b5-039b-51a8-b150-7dd8e9cc57cb,53950000,Respiratory therapy (procedure),,
+671064b5-039b-51a8-c915-e30dc9f77c09,2022-11-24,2023-10-21,671064b5-039b-51a8-7e40-8e6baa0a7e35,671064b5-039b-51a8-d6f8-eab20e6a30c0,53950000,Respiratory therapy (procedure),,
+12a088f3-264b-6a9f-b439-93f77b49c104,2014-05-12,,12a088f3-264b-6a9f-9a57-678747110969,12a088f3-264b-6a9f-8702-041e75386fa2,276239002,Therapy (regime/therapy),,
+12a088f3-264b-6a9f-d36d-58c485c57561,2016-06-21,,12a088f3-264b-6a9f-9a57-678747110969,12a088f3-264b-6a9f-29b9-11668da497d3,408869004,Musculoskeletal care (regime/therapy),239873007,Osteoarthritis of knee (disorder)
+12a088f3-264b-6a9f-548c-98d4bc9055e9,2020-12-05,2020-12-25,12a088f3-264b-6a9f-9a57-678747110969,12a088f3-264b-6a9f-2831-f44ac21e824c,53950000,Respiratory therapy (procedure),,
+12a088f3-264b-6a9f-1730-37ba232be11d,2022-04-24,,12a088f3-264b-6a9f-9a57-678747110969,12a088f3-264b-6a9f-985e-6f4d47831f5a,736285004,Hyperlipidemia clinical management plan (record artifact),55822004,Hyperlipidemia (disorder)
+11b2d013-d581-7187-c493-aa7a3656ea1f,1963-11-28,,11b2d013-d581-7187-e88b-7a04781d307b,11b2d013-d581-7187-7a79-2956faf81d8f,711282006,Skin condition care (regime/therapy),24079001,Atopic dermatitis (disorder)
+11b2d013-d581-7187-5836-2017e9ba5b85,1964-03-09,,11b2d013-d581-7187-e88b-7a04781d307b,11b2d013-d581-7187-0ef4-81f391d4964f,384758001,Self-care interventions (procedure),,
+11b2d013-d581-7187-bbb1-79d8aa011629,1985-05-20,,11b2d013-d581-7187-e88b-7a04781d307b,11b2d013-d581-7187-57cd-716ddd21bf12,735985000,Diabetes self management plan (record artifact),714628002,Prediabetes (finding)
+11b2d013-d581-7187-a8e8-b9cfd430a626,2016-09-07,2016-10-18,11b2d013-d581-7187-e88b-7a04781d307b,11b2d013-d581-7187-2e85-e46828c62d70,408869004,Musculoskeletal care (regime/therapy),,
+11b2d013-d581-7187-95e4-8d1d6e08f332,2018-06-04,2018-06-15,11b2d013-d581-7187-e88b-7a04781d307b,11b2d013-d581-7187-4cc5-e7190b685fac,53950000,Respiratory therapy (procedure),,
+e126e379-083f-ea08-3393-ca91db48e9a6,1980-03-01,,e126e379-083f-ea08-0358-303361acf072,e126e379-083f-ea08-e2a8-ce391d136ca1,384758001,Self-care interventions (procedure),,
+e126e379-083f-ea08-695e-1759783e3f3f,1995-10-27,,e126e379-083f-ea08-0358-303361acf072,e126e379-083f-ea08-91ef-310e8ea2278e,443402002,Lifestyle education regarding hypertension (procedure),59621000,Essential hypertension (disorder)
+e126e379-083f-ea08-a488-94593f93db1b,1995-10-27,,e126e379-083f-ea08-0358-303361acf072,e126e379-083f-ea08-91ef-310e8ea2278e,735985000,Diabetes self management plan (record artifact),714628002,Prediabetes (finding)
+e126e379-083f-ea08-26b9-a8ed3c340e13,2007-09-16,,e126e379-083f-ea08-0358-303361acf072,e126e379-083f-ea08-8b4d-0ce729c03d73,408869004,Musculoskeletal care (regime/therapy),239873007,Osteoarthritis of knee (disorder)
+20f1f5b5-38be-6554-b205-ad88923ac065,1983-12-05,,20f1f5b5-38be-6554-7a24-9fcc8d4bd6c4,20f1f5b5-38be-6554-c8d5-fd6095c35e0e,384758001,Self-care interventions (procedure),,
+20f1f5b5-38be-6554-cf10-b4503918f66e,2016-11-09,,20f1f5b5-38be-6554-7a24-9fcc8d4bd6c4,20f1f5b5-38be-6554-034d-bca5f9f06853,443402002,Lifestyle education regarding hypertension (procedure),59621000,Essential hypertension (disorder)
+88f931d5-4cfa-4be9-dfc7-686aa62f3be4,2014-03-30,,88f931d5-4cfa-4be9-c6be-738d5fc8c215,88f931d5-4cfa-4be9-e38d-063f5ec4b361,276239002,Therapy (regime/therapy),,
+88f931d5-4cfa-4be9-d11f-13d1f53428ea,2019-03-19,,88f931d5-4cfa-4be9-c6be-738d5fc8c215,88f931d5-4cfa-4be9-993c-fd9f88371a7c,735985000,Diabetes self management plan (record artifact),714628002,Prediabetes (finding)
+88f931d5-4cfa-4be9-6e24-f1aaf0323fe2,2020-11-08,2020-11-16,88f931d5-4cfa-4be9-c6be-738d5fc8c215,88f931d5-4cfa-4be9-f39a-91be8e7e10c2,53950000,Respiratory therapy (procedure),,
+88f931d5-4cfa-4be9-333f-484c8f0c6ce3,2021-07-16,2022-04-05,88f931d5-4cfa-4be9-c6be-738d5fc8c215,88f931d5-4cfa-4be9-c3a7-cf6fbbec9ecf,53950000,Respiratory therapy (procedure),,
+88f931d5-4cfa-4be9-cf65-d8d10959d198,2025-03-04,2025-04-22,88f931d5-4cfa-4be9-c6be-738d5fc8c215,88f931d5-4cfa-4be9-f324-344b2dbbfdd5,53950000,Respiratory therapy (procedure),,
+8e21cb1f-b016-dda9-2cbd-6965bca1b1b4,2017-11-22,2017-12-18,8e21cb1f-b016-dda9-1d06-c920c24a0b37,8e21cb1f-b016-dda9-4706-e0316b5bedb2,225358003,Wound care (regime/therapy),283385000,Laceration of thigh (disorder)
+8e21cb1f-b016-dda9-00ad-5a186ebb5260,2019-10-19,2019-12-02,8e21cb1f-b016-dda9-1d06-c920c24a0b37,8e21cb1f-b016-dda9-d9f7-bea783a7833d,276239002,Therapy (regime/therapy),,
+8e21cb1f-b016-dda9-3d59-f09d2a6c6eac,2020-01-16,2020-02-09,8e21cb1f-b016-dda9-1d06-c920c24a0b37,8e21cb1f-b016-dda9-47ad-6216eff4fb62,225358003,Wound care (regime/therapy),284549007,Laceration of hand (disorder)
+e300c149-9eaa-3d5a-1267-2d565230fef4,2011-08-17,,e300c149-9eaa-3d5a-57d9-ea8d4c996597,e300c149-9eaa-3d5a-9c58-b2713bee80e3,735985000,Diabetes self management plan (record artifact),714628002,Prediabetes (finding)
+f5de0af7-bfb4-270e-0eca-cf0b7199c3dc,2019-12-12,2019-12-21,f5de0af7-bfb4-270e-8175-e12515583ea8,f5de0af7-bfb4-270e-5f65-a985899fab3a,53950000,Respiratory therapy (procedure),,
+f5de0af7-bfb4-270e-1113-83123d042108,2020-01-09,2020-04-05,f5de0af7-bfb4-270e-8175-e12515583ea8,f5de0af7-bfb4-270e-6845-8859c859e2ac,385691007,Fracture care (regime/therapy),263102004,Fracture subluxation of wrist (disorder)
+f5de0af7-bfb4-270e-da61-f4df43892d0f,2022-09-18,2023-04-02,f5de0af7-bfb4-270e-8175-e12515583ea8,f5de0af7-bfb4-270e-05b1-48ed35a647c2,134435003,Routine antenatal care (regime/therapy),,
+c72a8c6e-1dfd-0a8b-25d7-aa6d9c55655c,2022-12-17,2023-01-10,c72a8c6e-1dfd-0a8b-20e7-066eadd4931c,c72a8c6e-1dfd-0a8b-349d-1fae209535ad,225358003,Wound care (regime/therapy),283371005,Laceration of forearm (disorder)
+b4679b26-64ac-c348-ad16-d807c71eea9f,2015-09-08,,b4679b26-64ac-c348-6667-1e9093ae866f,b4679b26-64ac-c348-cb06-4d11a8b4d994,384758001,Self-care interventions (procedure),,
+b4679b26-64ac-c348-40e8-6b7ba996093f,2020-12-07,2020-12-21,b4679b26-64ac-c348-6667-1e9093ae866f,b4679b26-64ac-c348-6053-c8c7c8c819d8,736376001,Infectious disease care plan (record artifact),,
+a82f0145-e797-d65d-5c5d-3b8cf859702f,2020-09-14,2020-09-25,a82f0145-e797-d65d-bebf-e49dd38bac1e,a82f0145-e797-d65d-a07f-5b2344a0fcf2,736376001,Infectious disease care plan (record artifact),,
+a82f0145-e797-d65d-38bc-7e55e09c06e1,2023-10-29,2024-06-03,a82f0145-e797-d65d-bebf-e49dd38bac1e,a82f0145-e797-d65d-1dbb-e8f13c7ff77b,134435003,Routine antenatal care (regime/therapy),,
+a82f0145-e797-d65d-66b6-c8b2cffeb0f6,2026-02-01,,a82f0145-e797-d65d-bebf-e49dd38bac1e,a82f0145-e797-d65d-a697-adb0b7220046,134435003,Routine antenatal care (regime/therapy),,
+07052ffe-5096-f813-c777-d5dfdaa79844,2018-12-07,2019-01-20,07052ffe-5096-f813-923b-f3a32be34399,07052ffe-5096-f813-5ea3-7017a8994402,276239002,Therapy (regime/therapy),,
+07052ffe-5096-f813-e91f-c3a932752df8,2019-02-19,,07052ffe-5096-f813-923b-f3a32be34399,07052ffe-5096-f813-84ed-4276966b88b0,276239002,Therapy (regime/therapy),,
+ea7deb48-7fa5-3406-5f50-11293178ecad,2014-01-17,,ea7deb48-7fa5-3406-28b9-051b0c18d363,ea7deb48-7fa5-3406-2a5f-4ad637b0c6ce,734163000,Care plan (record artifact),,
+843d8b33-f833-1324-1f23-412edbab60d6,2022-01-28,2022-03-30,843d8b33-f833-1324-2aa6-e07c91e49204,843d8b33-f833-1324-d2ac-b182c70f0f08,47387005,Head injury rehabilitation (regime/therapy),62106007,Concussion with no loss of consciousness (disorder)
+392c8ae6-3c3b-1ff7-7ed4-48481f7891ab,2014-08-29,,392c8ae6-3c3b-1ff7-c35c-4e64946db9b6,392c8ae6-3c3b-1ff7-e1f7-dd737ca234b3,736285004,Hyperlipidemia clinical management plan (record artifact),55822004,Hyperlipidemia (disorder)
+754c6983-a899-1c3c-ac8c-9df9a0fdf80a,2018-10-26,2018-12-21,754c6983-a899-1c3c-f51d-2af172b88b91,754c6983-a899-1c3c-01d5-3726388f5319,53950000,Respiratory therapy (procedure),,
+754c6983-a899-1c3c-ae7b-063f65d634f9,2019-01-29,2019-04-24,754c6983-a899-1c3c-f51d-2af172b88b91,754c6983-a899-1c3c-2e03-b91da0d3e350,385691007,Fracture care (regime/therapy),263102004,Fracture subluxation of wrist (disorder)
+754c6983-a899-1c3c-8452-411ab2a989d3,2019-02-22,2019-12-27,754c6983-a899-1c3c-f51d-2af172b88b91,754c6983-a899-1c3c-1c62-03ebfeaa4bc2,53950000,Respiratory therapy (procedure),,
+754c6983-a899-1c3c-0ea7-8985822ce155,2020-12-02,2020-12-02,754c6983-a899-1c3c-f51d-2af172b88b91,754c6983-a899-1c3c-4d1c-097cd87b48d5,736376001,Infectious disease care plan (record artifact),,
+754c6983-a899-1c3c-bb1e-4502011ab1b5,2020-12-02,2020-12-29,754c6983-a899-1c3c-f51d-2af172b88b91,754c6983-a899-1c3c-4d1c-097cd87b48d5,736376001,Infectious disease care plan (record artifact),,
+754c6983-a899-1c3c-c6b3-d3cf4382f170,2021-04-04,2021-05-15,754c6983-a899-1c3c-f51d-2af172b88b91,754c6983-a899-1c3c-c1f3-e7120bc6a617,773513001,Physiotherapy care plan (record artifact),44465007,Sprain of ankle (disorder)
+754c6983-a899-1c3c-5a33-a676d65a4eaf,2021-12-19,2022-02-01,754c6983-a899-1c3c-f51d-2af172b88b91,754c6983-a899-1c3c-e702-7f453558fc14,276239002,Therapy (regime/therapy),,
+392c8ae6-3c3b-1ff7-722d-822d526cb168,2018-10-29,2020-09-30,392c8ae6-3c3b-1ff7-c35c-4e64946db9b6,392c8ae6-3c3b-1ff7-3717-c32497693545,53950000,Respiratory therapy (procedure),,
+754c6983-a899-1c3c-be0c-7ff0224690f9,2023-07-07,2024-02-16,754c6983-a899-1c3c-f51d-2af172b88b91,754c6983-a899-1c3c-0ad8-47a50cf5dcaa,134435003,Routine antenatal care (regime/therapy),,
+392c8ae6-3c3b-1ff7-7d53-248ddc6c7460,2025-09-24,,392c8ae6-3c3b-1ff7-c35c-4e64946db9b6,392c8ae6-3c3b-1ff7-dd62-08c38a2be68c,443402002,Lifestyle education regarding hypertension (procedure),59621000,Essential hypertension (disorder)
+10751dec-9152-b658-baae-2714ba8a0b85,2015-04-20,2016-07-04,10751dec-9152-b658-beeb-ba433fbb9213,10751dec-9152-b658-c762-b3e012dda05e,134435003,Routine antenatal care (regime/therapy),,
+10751dec-9152-b658-88a5-95b0055e2265,2022-12-19,2023-07-24,10751dec-9152-b658-beeb-ba433fbb9213,10751dec-9152-b658-ed38-181cc57db296,134435003,Routine antenatal care (regime/therapy),,
+10751dec-9152-b658-0cb0-fbfad9807651,2023-12-18,2026-01-26,10751dec-9152-b658-beeb-ba433fbb9213,10751dec-9152-b658-070e-05385cf2cebb,53950000,Respiratory therapy (procedure),,
+054e161c-d33f-0970-60f4-101c8c82f145,1994-10-31,,054e161c-d33f-0970-2018-1f19582e0813,054e161c-d33f-0970-25c1-d2a61da2eaa4,734163000,Care plan (record artifact),,
+054e161c-d33f-0970-611d-489e563d079e,2012-02-27,,054e161c-d33f-0970-2018-1f19582e0813,054e161c-d33f-0970-d470-83453a8ed73f,443402002,Lifestyle education regarding hypertension (procedure),59621000,Essential hypertension (disorder)
+10751dec-9152-b658-81a2-b333648f8bbb,2024-01-08,2024-07-22,10751dec-9152-b658-beeb-ba433fbb9213,10751dec-9152-b658-d44e-5122a6d92eed,134435003,Routine antenatal care (regime/therapy),,
+054e161c-d33f-0970-3ad2-a3792c206ce9,2017-01-16,2017-08-28,054e161c-d33f-0970-2018-1f19582e0813,054e161c-d33f-0970-c898-6ee82c0a7ede,134435003,Routine antenatal care (regime/therapy),,
+054e161c-d33f-0970-5275-f296c179ef04,2019-04-08,,054e161c-d33f-0970-2018-1f19582e0813,054e161c-d33f-0970-2c47-9312fb9b2d43,735985000,Diabetes self management plan (record artifact),714628002,Prediabetes (finding)
+054e161c-d33f-0970-a8ba-f68ce57d5498,2025-10-05,,054e161c-d33f-0970-2018-1f19582e0813,054e161c-d33f-0970-c310-0015648b62d2,53950000,Respiratory therapy (procedure),,
+fb36d3d9-666c-c4c2-3233-89299ebe001d,2003-02-18,,fb36d3d9-666c-c4c2-bb96-c9195538d4df,fb36d3d9-666c-c4c2-94a7-65657ae2e070,735985000,Diabetes self management plan (record artifact),714628002,Prediabetes (finding)
+fb36d3d9-666c-c4c2-9493-b0a744e9aca8,2017-11-07,2018-12-04,fb36d3d9-666c-c4c2-bb96-c9195538d4df,fb36d3d9-666c-c4c2-4d85-8597661c7aa4,53950000,Respiratory therapy (procedure),,
+fb36d3d9-666c-c4c2-ab7d-db5cc18266a0,2024-04-29,2024-06-10,fb36d3d9-666c-c4c2-bb96-c9195538d4df,fb36d3d9-666c-c4c2-961b-af7d881e8c4f,385691007,Fracture care (regime/therapy),65966004,Fracture of forearm (disorder)
+0369610a-4641-e2d5-265c-caa5870e07ad,2008-09-30,,0369610a-4641-e2d5-80b2-844b2bd99f16,0369610a-4641-e2d5-48bd-4b95405a5312,408869004,Musculoskeletal care (regime/therapy),239873007,Osteoarthritis of knee (disorder)
+0369610a-4641-e2d5-35c4-5f1fc7eeb473,2013-08-11,,0369610a-4641-e2d5-80b2-844b2bd99f16,0369610a-4641-e2d5-412c-996cd46cce28,735985000,Diabetes self management plan (record artifact),714628002,Prediabetes (finding)
+0369610a-4641-e2d5-a7d4-7c5f8963f1b4,2015-08-16,,0369610a-4641-e2d5-80b2-844b2bd99f16,0369610a-4641-e2d5-f9eb-6b7ed8c78408,734163000,Care plan (record artifact),,
+0369610a-4641-e2d5-a6bb-1d191b7c7a95,2017-03-19,2017-08-20,0369610a-4641-e2d5-80b2-844b2bd99f16,0369610a-4641-e2d5-5f3f-27fc4ccd84b5,53950000,Respiratory therapy (procedure),,
+0369610a-4641-e2d5-f6f7-934115a4bc7f,2020-03-22,2020-04-21,0369610a-4641-e2d5-80b2-844b2bd99f16,0369610a-4641-e2d5-4c8e-74ecde52cba4,47387005,Head injury rehabilitation (regime/therapy),62106007,Concussion with no loss of consciousness (disorder)
+0369610a-4641-e2d5-d6df-be3d22268d72,2025-08-17,,0369610a-4641-e2d5-80b2-844b2bd99f16,0369610a-4641-e2d5-80f5-773767cc5473,443402002,Lifestyle education regarding hypertension (procedure),59621000,Essential hypertension (disorder)
+717861a2-ab2b-2d2a-57cc-3f4ac1bcd168,1997-04-02,,717861a2-ab2b-2d2a-6a8f-6388dbff69d2,717861a2-ab2b-2d2a-bb2a-63814dbaaedc,384758001,Self-care interventions (procedure),,
+717861a2-ab2b-2d2a-4c79-e1d2125d44d3,2006-02-21,,717861a2-ab2b-2d2a-6a8f-6388dbff69d2,717861a2-ab2b-2d2a-b779-486154fedeaa,443402002,Lifestyle education regarding hypertension (procedure),59621000,Essential hypertension (disorder)
+717861a2-ab2b-2d2a-6130-84e1bf7b7c95,2013-04-02,,717861a2-ab2b-2d2a-6a8f-6388dbff69d2,717861a2-ab2b-2d2a-1d83-4b7df44c2b1c,735985000,Diabetes self management plan (record artifact),714628002,Prediabetes (finding)
+717861a2-ab2b-2d2a-9898-77d9ad66ae9b,2014-03-28,,717861a2-ab2b-2d2a-6a8f-6388dbff69d2,717861a2-ab2b-2d2a-04da-7f42d305006b,276239002,Therapy (regime/therapy),,
+717861a2-ab2b-2d2a-2bb8-f0f9a82227aa,2025-11-20,2025-11-30,717861a2-ab2b-2d2a-6a8f-6388dbff69d2,717861a2-ab2b-2d2a-53e6-9bf6caaeb2bf,53950000,Respiratory therapy (procedure),,
+717861a2-ab2b-2d2a-e4a3-ce9fa14e2a24,2025-12-24,,717861a2-ab2b-2d2a-6a8f-6388dbff69d2,717861a2-ab2b-2d2a-69fc-e9852c0028ed,734163000,Care plan (record artifact),78275009,Obstructive sleep apnea syndrome (disorder)
+4ca3be26-4f97-27f0-ab6b-adf42b387e3d,1984-09-16,,4ca3be26-4f97-27f0-32fa-6ea155eba23a,4ca3be26-4f97-27f0-7e8a-452fd6287e80,443402002,Lifestyle education regarding hypertension (procedure),59621000,Essential hypertension (disorder)
+4ca3be26-4f97-27f0-4654-970b1488e0f5,1999-04-30,,4ca3be26-4f97-27f0-32fa-6ea155eba23a,4ca3be26-4f97-27f0-2a3e-52ce696d4289,734163000,Care plan (record artifact),,
+4ca3be26-4f97-27f0-a603-d0959b286ba7,2020-07-17,2020-07-17,4ca3be26-4f97-27f0-32fa-6ea155eba23a,4ca3be26-4f97-27f0-8bd0-b8da2a062ab4,736376001,Infectious disease care plan (record artifact),,
+4ca3be26-4f97-27f0-d725-0b0c36f422dd,2020-07-17,2020-08-19,4ca3be26-4f97-27f0-32fa-6ea155eba23a,4ca3be26-4f97-27f0-8bd0-b8da2a062ab4,736376001,Infectious disease care plan (record artifact),,
+4ca3be26-4f97-27f0-39de-7e1c534ef99d,2021-01-15,,4ca3be26-4f97-27f0-32fa-6ea155eba23a,4ca3be26-4f97-27f0-69b5-43f7c9377a8b,736252007,Cancer care plan (record artifact),109838007,Overlapping malignant neoplasm of colon (disorder)
+4ca3be26-4f97-27f0-4d30-39b5d8ae3836,2021-01-26,2021-02-12,4ca3be26-4f97-27f0-32fa-6ea155eba23a,4ca3be26-4f97-27f0-14b9-6472185e616d,737567002,Major surgery care management (procedure),109838007,Overlapping malignant neoplasm of colon (disorder)
+f8540aed-49fc-9dd6-d67d-4aac0c296a4f,2017-08-05,2020-09-27,f8540aed-49fc-9dd6-b195-288635b1d17a,f8540aed-49fc-9dd6-4495-a3973c78b698,711282006,Skin condition care (regime/therapy),40275004,Contact dermatitis (disorder)
+f8540aed-49fc-9dd6-29b5-623003dd0725,2017-08-22,,f8540aed-49fc-9dd6-b195-288635b1d17a,f8540aed-49fc-9dd6-1bcd-3fcad13df54a,384758001,Self-care interventions (procedure),,
+f8540aed-49fc-9dd6-d8f1-748f5f0b47c9,2017-08-22,2021-09-17,f8540aed-49fc-9dd6-b195-288635b1d17a,f8540aed-49fc-9dd6-51a2-1bc66002a9dd,170836005,Allergic disorder monitoring (regime/therapy),,
+f8540aed-49fc-9dd6-5510-ed7c1775058f,2017-11-01,2018-01-25,f8540aed-49fc-9dd6-b195-288635b1d17a,f8540aed-49fc-9dd6-d5e5-59bbd2304188,47387005,Head injury rehabilitation (regime/therapy),62106007,Concussion with no loss of consciousness (disorder)
+1c39de5b-289a-3a1a-a744-839c205c8c1e,1985-04-20,,1c39de5b-289a-3a1a-669b-2f756efb8bcb,1c39de5b-289a-3a1a-857a-00c06510a68f,735985000,Diabetes self management plan (record artifact),714628002,Prediabetes (finding)
+1c39de5b-289a-3a1a-a31e-907e08aee2bc,1993-02-14,,1c39de5b-289a-3a1a-669b-2f756efb8bcb,1c39de5b-289a-3a1a-b93d-5dafe42478a7,734163000,Care plan (record artifact),73430006,Sleep apnea (disorder)
+1c39de5b-289a-3a1a-ed04-88d2f2e6c614,1998-10-17,,1c39de5b-289a-3a1a-669b-2f756efb8bcb,1c39de5b-289a-3a1a-d8b2-f67885428de9,443402002,Lifestyle education regarding hypertension (procedure),59621000,Essential hypertension (disorder)
+2faf5170-7c17-9c76-c363-18a2ec358f7d,2025-02-19,2025-03-30,2faf5170-7c17-9c76-c091-5349b5ecad23,2faf5170-7c17-9c76-bf08-b5d17e3fa231,408869004,Musculoskeletal care (regime/therapy),,
+2faf5170-7c17-9c76-06b9-fb6f1ce1d594,2026-02-05,2026-02-19,2faf5170-7c17-9c76-c091-5349b5ecad23,2faf5170-7c17-9c76-8362-62f6eae1fc34,225358003,Wound care (regime/therapy),283371005,Laceration of forearm (disorder)
+d9044272-63af-eca3-b898-93e140e8bfb1,1981-09-13,,d9044272-63af-eca3-2a0c-ec9f9c10a98f,d9044272-63af-eca3-d7d3-4fd988b3e0f1,735985000,Diabetes self management plan (record artifact),714628002,Prediabetes (finding)
+d9044272-63af-eca3-a453-154247f1f3f9,2003-07-06,,d9044272-63af-eca3-2a0c-ec9f9c10a98f,d9044272-63af-eca3-3d68-33a5a00431a9,443402002,Lifestyle education regarding hypertension (procedure),59621000,Essential hypertension (disorder)
+d9044272-63af-eca3-55e4-47ad78950869,2025-07-06,2025-08-15,d9044272-63af-eca3-2a0c-ec9f9c10a98f,d9044272-63af-eca3-d29f-96e2ff0f6b28,385691007,Fracture care (regime/therapy),65966004,Fracture of forearm (disorder)
+2b31de7e-3596-37c7-ac6b-84718d21b29b,2006-03-23,,2b31de7e-3596-37c7-1d46-db12d82e73ef,2b31de7e-3596-37c7-4dc3-32ad93a75ca4,443402002,Lifestyle education regarding hypertension (procedure),59621000,Essential hypertension (disorder)
+2b31de7e-3596-37c7-19da-9e6b6c7ce23f,2019-04-04,2019-04-15,2b31de7e-3596-37c7-1d46-db12d82e73ef,2b31de7e-3596-37c7-ea27-7ba4c8adb1a7,53950000,Respiratory therapy (procedure),,
+2b31de7e-3596-37c7-0bad-56f2e1314c4c,2019-04-22,2019-06-25,2b31de7e-3596-37c7-1d46-db12d82e73ef,2b31de7e-3596-37c7-90c6-90061303f2ab,385691007,Fracture care (regime/therapy),65966004,Fracture of forearm (disorder)
+4bab2d0f-4783-619c-bb6b-e26a4940b8a6,2006-01-18,,4bab2d0f-4783-619c-46b2-f656667ffb67,4bab2d0f-4783-619c-3070-5abef1affb83,735985000,Diabetes self management plan (record artifact),714628002,Prediabetes (finding)
+4bab2d0f-4783-619c-3504-c452f30aaa2a,2023-05-23,2023-06-14,4bab2d0f-4783-619c-46b2-f656667ffb67,4bab2d0f-4783-619c-96ff-c38300b14b61,225358003,Wound care (regime/therapy),284549007,Laceration of hand (disorder)
+e94fc8e2-b867-5164-30cc-45c18cdab080,1956-09-13,,e94fc8e2-b867-5164-0607-5e5eb581b150,e94fc8e2-b867-5164-ff37-f99a64379c85,384758001,Self-care interventions (procedure),,
+e94fc8e2-b867-5164-a348-cc7bd2f6c9a5,2002-01-28,,e94fc8e2-b867-5164-0607-5e5eb581b150,e94fc8e2-b867-5164-4f6f-3c6ecf9f02d0,134435003,Routine antenatal care (regime/therapy),,
+7bbc22dd-2b36-8b49-a9e3-8165e3009398,2000-09-27,,7bbc22dd-2b36-8b49-3bcc-14c25dafd13e,7bbc22dd-2b36-8b49-6cb7-76ca7e7d75c2,734163000,Care plan (record artifact),78275009,Obstructive sleep apnea syndrome (disorder)
+a8bef5c2-6743-79e8-68a7-13f5d2247170,1970-10-31,,a8bef5c2-6743-79e8-8477-bc3b6244c334,a8bef5c2-6743-79e8-8ef1-59a7f4544d31,699728000,Asthma self management (regime/therapy),233678006,Childhood asthma (disorder)
+a8bef5c2-6743-79e8-a225-f53f8282937e,1971-04-29,,a8bef5c2-6743-79e8-8477-bc3b6244c334,a8bef5c2-6743-79e8-1d28-c9bf75079461,711282006,Skin condition care (regime/therapy),24079001,Atopic dermatitis (disorder)
+7bbc22dd-2b36-8b49-520f-a55247e423ee,2016-12-30,,7bbc22dd-2b36-8b49-3bcc-14c25dafd13e,7bbc22dd-2b36-8b49-0e11-5432184f0f6e,443402002,Lifestyle education regarding hypertension (procedure),59621000,Essential hypertension (disorder)
+a8bef5c2-6743-79e8-692a-d20348b75195,1971-05-19,,a8bef5c2-6743-79e8-8477-bc3b6244c334,a8bef5c2-6743-79e8-1ba9-48966381896d,384758001,Self-care interventions (procedure),,
+a8bef5c2-6743-79e8-12dc-8c00b4ff0e35,1993-12-19,,a8bef5c2-6743-79e8-8477-bc3b6244c334,a8bef5c2-6743-79e8-5c42-c36ba9ae8298,443402002,Lifestyle education regarding hypertension (procedure),59621000,Essential hypertension (disorder)
+a8bef5c2-6743-79e8-b529-bf461487bd2a,2008-06-27,,a8bef5c2-6743-79e8-8477-bc3b6244c334,a8bef5c2-6743-79e8-51d0-24af659ec59a,736372004,Discharge care plan (record artifact),,
+7bbc22dd-2b36-8b49-42e9-67b2a8be6d5d,2020-12-10,2020-12-23,7bbc22dd-2b36-8b49-3bcc-14c25dafd13e,7bbc22dd-2b36-8b49-2618-71fd761532a0,53950000,Respiratory therapy (procedure),,
+d20dc49f-5674-961e-b89d-dfa1f98daac2,1988-02-03,,d20dc49f-5674-961e-a123-6e3000654b95,d20dc49f-5674-961e-602e-5819906cd4ec,718347000,Mental health care plan (record artifact),36923009,Major depression  single episode (disorder)
+d20dc49f-5674-961e-5665-ec03e40a68de,1988-02-03,,d20dc49f-5674-961e-a123-6e3000654b95,d20dc49f-5674-961e-55f7-bdd64b7c22a6,737434004,Major depressive disorder clinical management plan (record artifact),370143000,Major depressive disorder (disorder)
+d20dc49f-5674-961e-955a-95209d0f53af,2021-06-16,2021-07-19,d20dc49f-5674-961e-a123-6e3000654b95,d20dc49f-5674-961e-ea70-e86ce9c92c57,773513001,Physiotherapy care plan (record artifact),44465007,Sprain of ankle (disorder)
+d20dc49f-5674-961e-fc55-93bcba6284a8,2022-01-30,2023-01-11,d20dc49f-5674-961e-a123-6e3000654b95,d20dc49f-5674-961e-f504-8b40f4ee8307,53950000,Respiratory therapy (procedure),,
+d20dc49f-5674-961e-1cb0-75454196d4f8,2022-03-02,,d20dc49f-5674-961e-a123-6e3000654b95,d20dc49f-5674-961e-8283-166d73c9e443,736285004,Hyperlipidemia clinical management plan (record artifact),55822004,Hyperlipidemia (disorder)
+d20dc49f-5674-961e-bb59-9820c7dca603,2026-03-05,,d20dc49f-5674-961e-a123-6e3000654b95,d20dc49f-5674-961e-3de0-88c95e250677,408869004,Musculoskeletal care (regime/therapy),201834006,Localized  primary osteoarthritis of the hand (disorder)
+a8bef5c2-6743-79e8-3ff2-24fdb9c074f0,2024-03-31,2024-04-21,a8bef5c2-6743-79e8-8477-bc3b6244c334,a8bef5c2-6743-79e8-ecda-45a31770e15b,53950000,Respiratory therapy (procedure),,
+a8bef5c2-6743-79e8-09d1-870748ef4085,2026-04-22,,a8bef5c2-6743-79e8-8477-bc3b6244c334,a8bef5c2-6743-79e8-7968-1a29f8fb9c2f,736690008,Dialysis care plan (record artifact),,
+e60a6ecc-5639-5800-f227-2f29e4d1f2cf,2022-02-16,,e60a6ecc-5639-5800-4bf2-8e8a2865e55c,e60a6ecc-5639-5800-e1b1-05a8a052ece9,276239002,Therapy (regime/therapy),,
+e60a6ecc-5639-5800-02b4-60e8b538fccf,2022-05-18,2022-06-10,e60a6ecc-5639-5800-4bf2-8e8a2865e55c,e60a6ecc-5639-5800-0871-363a5815c451,225358003,Wound care (regime/therapy),284549007,Laceration of hand (disorder)
+e60a6ecc-5639-5800-e7e1-2a7eea0020fe,2024-06-15,2024-07-02,e60a6ecc-5639-5800-4bf2-8e8a2865e55c,e60a6ecc-5639-5800-2bdb-c9b8aecbdd25,53950000,Respiratory therapy (procedure),,
+e60a6ecc-5639-5800-8ef1-ac8c12bd9190,2026-01-25,2026-02-06,e60a6ecc-5639-5800-4bf2-8e8a2865e55c,e60a6ecc-5639-5800-1266-aac00ec3ee3b,53950000,Respiratory therapy (procedure),,
+744a7169-4e89-61ff-d40d-07ac820f8982,2017-07-22,2017-11-13,744a7169-4e89-61ff-27f2-3c736abf4368,744a7169-4e89-61ff-a7ab-ae6ad1f0c20e,53950000,Respiratory therapy (procedure),,
+744a7169-4e89-61ff-aef6-fdda8538ec6c,2020-06-27,2020-06-27,744a7169-4e89-61ff-27f2-3c736abf4368,744a7169-4e89-61ff-31a7-dcec13b2ee19,736376001,Infectious disease care plan (record artifact),,
+744a7169-4e89-61ff-a6bb-dcd755f2f79e,2020-06-27,2020-07-21,744a7169-4e89-61ff-27f2-3c736abf4368,744a7169-4e89-61ff-31a7-dcec13b2ee19,736376001,Infectious disease care plan (record artifact),,
+744a7169-4e89-61ff-cf77-dccd81ae5251,2022-11-23,2024-02-23,744a7169-4e89-61ff-27f2-3c736abf4368,744a7169-4e89-61ff-5120-a2324e1bdfe6,711282006,Skin condition care (regime/therapy),40275004,Contact dermatitis (disorder)
+744a7169-4e89-61ff-29ed-359b0f00ced7,2023-01-02,,744a7169-4e89-61ff-27f2-3c736abf4368,744a7169-4e89-61ff-3251-47b8121a3023,276239002,Therapy (regime/therapy),,
+79402472-6884-1aca-5f72-f3bebcdea6eb,1998-03-02,,79402472-6884-1aca-759a-a23f36ee8dca,79402472-6884-1aca-8afc-f1ce4b9a5e80,735985000,Diabetes self management plan (record artifact),714628002,Prediabetes (finding)
+79402472-6884-1aca-a1c6-e022f1fb3863,2019-10-23,,79402472-6884-1aca-759a-a23f36ee8dca,79402472-6884-1aca-6392-9dbb67bf647a,736372004,Discharge care plan (record artifact),,
+79402472-6884-1aca-f229-16689e9baa65,2023-02-13,2023-03-10,79402472-6884-1aca-759a-a23f36ee8dca,79402472-6884-1aca-69be-f3b8bb21877a,225358003,Wound care (regime/therapy),283385000,Laceration of thigh (disorder)
+79402472-6884-1aca-ce76-5d271cc2d64f,2025-01-03,,79402472-6884-1aca-759a-a23f36ee8dca,79402472-6884-1aca-08b8-5c371b99da9a,408869004,Musculoskeletal care (regime/therapy),239873007,Osteoarthritis of knee (disorder)
+b3c9a883-40ea-1452-7f14-41ef89467825,1978-09-27,,b3c9a883-40ea-1452-7b76-62e552e033d2,b3c9a883-40ea-1452-5da4-29e80af78d68,735985000,Diabetes self management plan (record artifact),714628002,Prediabetes (finding)
+b3c9a883-40ea-1452-f253-46cb2e7abb44,1996-12-16,,b3c9a883-40ea-1452-7b76-62e552e033d2,b3c9a883-40ea-1452-d87b-075ff783e54f,408869004,Musculoskeletal care (regime/therapy),239872002,Osteoarthritis of hip (disorder)
+b3c9a883-40ea-1452-54bc-6d6818afa688,2023-06-06,2023-11-08,b3c9a883-40ea-1452-7b76-62e552e033d2,b3c9a883-40ea-1452-8b28-45efe6f466b9,53950000,Respiratory therapy (procedure),,
+2925a752-da6a-ef1f-5ffe-460d61e47514,2017-06-06,2017-07-09,2925a752-da6a-ef1f-31aa-68b0c2ff5027,2925a752-da6a-ef1f-de42-04d3abf62448,773513001,Physiotherapy care plan (record artifact),44465007,Sprain of ankle (disorder)
+2925a752-da6a-ef1f-6220-62f04f27a21e,2018-03-28,,2925a752-da6a-ef1f-31aa-68b0c2ff5027,2925a752-da6a-ef1f-6545-26dfdcbc0e28,735985000,Diabetes self management plan (record artifact),714628002,Prediabetes (finding)
+465dd060-e77a-9924-58b9-28283abc234d,2012-05-19,,465dd060-e77a-9924-0d7a-75d52d39a714,465dd060-e77a-9924-ed16-ec6b32af8d69,736285004,Hyperlipidemia clinical management plan (record artifact),55822004,Hyperlipidemia (disorder)
+465dd060-e77a-9924-d0d2-ccf89a1f5381,2016-05-10,2016-05-25,465dd060-e77a-9924-0d7a-75d52d39a714,465dd060-e77a-9924-8f1c-84bab1c1b233,225358003,Wound care (regime/therapy),283385000,Laceration of thigh (disorder)
+465dd060-e77a-9924-c1e3-984a81225436,2017-07-11,2017-08-21,465dd060-e77a-9924-0d7a-75d52d39a714,465dd060-e77a-9924-fbd9-740c622ea7a2,133901003,Burn care (regime/therapy),403191005,Partial thickness burn (disorder)
+7f857501-0257-2c7f-dc50-67844a0a9b45,2013-03-26,,7f857501-0257-2c7f-2e8f-9886705681f3,7f857501-0257-2c7f-674f-bda34df7c570,408869004,Musculoskeletal care (regime/therapy),239873007,Osteoarthritis of knee (disorder)
+465dd060-e77a-9924-2e47-779d03c9f01f,2019-11-13,2019-11-21,465dd060-e77a-9924-0d7a-75d52d39a714,465dd060-e77a-9924-28b3-04265026bc8d,53950000,Respiratory therapy (procedure),,
+465dd060-e77a-9924-c1fe-deb756f4fcd5,2020-10-16,2020-10-16,465dd060-e77a-9924-0d7a-75d52d39a714,465dd060-e77a-9924-981f-670c8175fa49,736376001,Infectious disease care plan (record artifact),,
+465dd060-e77a-9924-7585-846299a80706,2020-10-16,2020-11-02,465dd060-e77a-9924-0d7a-75d52d39a714,465dd060-e77a-9924-981f-670c8175fa49,736376001,Infectious disease care plan (record artifact),,
+465dd060-e77a-9924-6eb3-87ad9a86e6e6,2021-10-03,2021-10-21,465dd060-e77a-9924-0d7a-75d52d39a714,465dd060-e77a-9924-e4aa-55f58d233ef9,225358003,Wound care (regime/therapy),283371005,Laceration of forearm (disorder)
+7f857501-0257-2c7f-782f-11af3a31af44,2019-01-12,2019-03-27,7f857501-0257-2c7f-2e8f-9886705681f3,7f857501-0257-2c7f-983b-fa9ff7752a70,773513001,Physiotherapy care plan (record artifact),444448004,Injury of medial collateral ligament of knee (disorder)
+7f857501-0257-2c7f-3c20-18a2ab44d342,2025-06-21,,7f857501-0257-2c7f-2e8f-9886705681f3,7f857501-0257-2c7f-ca1e-2eaffd4b910c,735985000,Diabetes self management plan (record artifact),44054006,Diabetes mellitus type 2 (disorder)
+3844e0c5-14c7-8f87-debc-9d4304cc6bb7,1979-01-25,,3844e0c5-14c7-8f87-19b0-8f769b3bdd70,3844e0c5-14c7-8f87-93e7-b3e8963da864,735985000,Diabetes self management plan (record artifact),714628002,Prediabetes (finding)
+3844e0c5-14c7-8f87-b011-9733390b2e81,1997-12-25,,3844e0c5-14c7-8f87-19b0-8f769b3bdd70,3844e0c5-14c7-8f87-00d8-f8610bac6567,736285004,Hyperlipidemia clinical management plan (record artifact),55822004,Hyperlipidemia (disorder)
+3844e0c5-14c7-8f87-6fe5-0754832eeb54,2018-10-18,2019-02-14,3844e0c5-14c7-8f87-19b0-8f769b3bdd70,3844e0c5-14c7-8f87-722e-9e0115dcab52,53950000,Respiratory therapy (procedure),,
+3844e0c5-14c7-8f87-8a84-3b8d7f3d72e5,2023-04-25,2023-05-17,3844e0c5-14c7-8f87-19b0-8f769b3bdd70,3844e0c5-14c7-8f87-0739-dac094380462,773513001,Physiotherapy care plan (record artifact),44465007,Sprain of ankle (disorder)
+83948281-33ad-4a11-2c05-827dd5a1a20e,2006-12-16,,83948281-33ad-4a11-0a3d-04484caf2ab9,83948281-33ad-4a11-d08f-f0708f9baeca,735985000,Diabetes self management plan (record artifact),714628002,Prediabetes (finding)
+83948281-33ad-4a11-8c00-9569c1ff2d08,2023-02-24,2023-03-20,83948281-33ad-4a11-0a3d-04484caf2ab9,83948281-33ad-4a11-c3c1-bf168e55ba2e,225358003,Wound care (regime/therapy),284549007,Laceration of hand (disorder)
+4642b627-0caa-32c4-7cd9-a08834a12634,2019-12-01,2020-01-10,4642b627-0caa-32c4-a7cd-87689252d332,4642b627-0caa-32c4-77d7-bc06943f1a51,773513001,Physiotherapy care plan (record artifact),70704007,Sprain of wrist (disorder)
+4642b627-0caa-32c4-985e-241d089f0a00,2023-12-28,2024-11-08,4642b627-0caa-32c4-a7cd-87689252d332,4642b627-0caa-32c4-3794-4d1fb61c1a1e,53950000,Respiratory therapy (procedure),,
+4642b627-0caa-32c4-d1b1-b31adc724621,2024-12-10,,4642b627-0caa-32c4-a7cd-87689252d332,4642b627-0caa-32c4-9af7-c91c068c47fe,276239002,Therapy (regime/therapy),,
+8db9c819-1c0b-c9a9-db9c-351b8eed636d,1991-04-03,,8db9c819-1c0b-c9a9-3e31-4b85f52201d2,8db9c819-1c0b-c9a9-d45e-cc326badf2a1,384758001,Self-care interventions (procedure),,
+8db9c819-1c0b-c9a9-fc2f-87b3a1519d67,2020-11-01,2020-11-01,8db9c819-1c0b-c9a9-3e31-4b85f52201d2,8db9c819-1c0b-c9a9-1523-9946eb18ee0a,736376001,Infectious disease care plan (record artifact),,
+8db9c819-1c0b-c9a9-fc59-209a9e68f1b1,2020-11-01,2020-11-25,8db9c819-1c0b-c9a9-3e31-4b85f52201d2,8db9c819-1c0b-c9a9-1523-9946eb18ee0a,736376001,Infectious disease care plan (record artifact),,
+8db9c819-1c0b-c9a9-bd0c-9525c5a29ed6,2021-11-27,2021-12-22,8db9c819-1c0b-c9a9-3e31-4b85f52201d2,8db9c819-1c0b-c9a9-e429-fa4a945b4024,773513001,Physiotherapy care plan (record artifact),44465007,Sprain of ankle (disorder)
+c5d42b3b-72de-b953-3359-20fc6537bef1,2022-10-17,,c5d42b3b-72de-b953-545d-1de4cf59d279,c5d42b3b-72de-b953-aaf9-cd816bebed6c,384758001,Self-care interventions (procedure),,
+c5d42b3b-72de-b953-5aeb-231526ce0433,2023-07-12,2023-08-23,c5d42b3b-72de-b953-545d-1de4cf59d279,c5d42b3b-72de-b953-2c38-283e6f50b2c1,53950000,Respiratory therapy (procedure),,
+c5d42b3b-72de-b953-77ef-6000abcd5aeb,2024-12-24,,c5d42b3b-72de-b953-545d-1de4cf59d279,c5d42b3b-72de-b953-6b9b-b2bb8ced6420,699728000,Asthma self management (regime/therapy),233678006,Childhood asthma (disorder)
+c5d42b3b-72de-b953-6033-33916ffa8b7e,2025-11-04,2026-01-15,c5d42b3b-72de-b953-545d-1de4cf59d279,c5d42b3b-72de-b953-b0ff-e34ae52934ba,408869004,Musculoskeletal care (regime/therapy),,
+42c1eb05-09a9-eeda-1e8b-d6c1b792c0c1,2015-05-06,2016-07-06,42c1eb05-09a9-eeda-a957-d822de66c536,42c1eb05-09a9-eeda-96d7-d96c9705f1f1,53950000,Respiratory therapy (procedure),,
+42c1eb05-09a9-eeda-35c2-44cce14662ba,2020-07-01,,42c1eb05-09a9-eeda-a957-d822de66c536,42c1eb05-09a9-eeda-d1bb-3847377c6c2f,734163000,Care plan (record artifact),78275009,Obstructive sleep apnea syndrome (disorder)
+42c1eb05-09a9-eeda-e430-be1abaa55a49,2023-07-24,,42c1eb05-09a9-eeda-a957-d822de66c536,42c1eb05-09a9-eeda-0fa4-c3341031324d,736372004,Discharge care plan (record artifact),,
+21adc8c0-7e1e-5167-1c6b-de6a9c55f819,1972-07-14,,21adc8c0-7e1e-5167-1ac1-5449a6a2c73f,21adc8c0-7e1e-5167-9aaa-2c39462df2b2,735985000,Diabetes self management plan (record artifact),714628002,Prediabetes (finding)
+21adc8c0-7e1e-5167-1210-2c220178ca2e,1994-07-28,,21adc8c0-7e1e-5167-1ac1-5449a6a2c73f,21adc8c0-7e1e-5167-9f83-48361460da29,736372004,Discharge care plan (record artifact),,
+21adc8c0-7e1e-5167-ddc6-6d2416f54bbe,2022-08-22,2022-08-29,21adc8c0-7e1e-5167-1ac1-5449a6a2c73f,21adc8c0-7e1e-5167-f50b-80247f3e0e78,53950000,Respiratory therapy (procedure),,
+2d457e3d-90cb-357e-b50e-3b24746b5623,1965-09-01,,2d457e3d-90cb-357e-f7e0-3014068d2f29,2d457e3d-90cb-357e-743f-b3f4d54d405f,384758001,Self-care interventions (procedure),,
+2d457e3d-90cb-357e-0bc5-712b0ce89640,1967-10-16,,2d457e3d-90cb-357e-f7e0-3014068d2f29,2d457e3d-90cb-357e-0478-db33ececeb67,699728000,Asthma self management (regime/therapy),233678006,Childhood asthma (disorder)
+2d457e3d-90cb-357e-c204-f3d7c675f218,2006-03-20,,2d457e3d-90cb-357e-f7e0-3014068d2f29,2d457e3d-90cb-357e-c11b-ee139d0adee4,443402002,Lifestyle education regarding hypertension (procedure),59621000,Essential hypertension (disorder)
+2d457e3d-90cb-357e-0b50-6a701f2cf352,2008-02-11,,2d457e3d-90cb-357e-f7e0-3014068d2f29,2d457e3d-90cb-357e-d74a-cf2b6ae99f67,735985000,Diabetes self management plan (record artifact),714628002,Prediabetes (finding)
+2d457e3d-90cb-357e-0b03-57fe5b5e89c5,2019-02-04,,2d457e3d-90cb-357e-f7e0-3014068d2f29,2d457e3d-90cb-357e-39f5-4b4d62de3f9a,736285004,Hyperlipidemia clinical management plan (record artifact),55822004,Hyperlipidemia (disorder)
+2d457e3d-90cb-357e-43a2-a3162588f925,2022-09-19,2022-09-28,2d457e3d-90cb-357e-f7e0-3014068d2f29,2d457e3d-90cb-357e-9fee-df91e8982b09,53950000,Respiratory therapy (procedure),,
+d1838618-2a96-9761-3f64-314e8ea6baa0,1954-06-29,,d1838618-2a96-9761-0b8d-89a92a022bcc,d1838618-2a96-9761-24ff-deabffd5fa0c,408869004,Musculoskeletal care (regime/therapy),239873007,Osteoarthritis of knee (disorder)
+d1838618-2a96-9761-be5b-bf929db36249,1959-07-22,,d1838618-2a96-9761-0b8d-89a92a022bcc,d1838618-2a96-9761-f2e9-ffb81a34a3f5,443402002,Lifestyle education regarding hypertension (procedure),59621000,Essential hypertension (disorder)
+d1838618-2a96-9761-e16b-4269f5022146,1962-08-08,,d1838618-2a96-9761-0b8d-89a92a022bcc,d1838618-2a96-9761-610e-125ade637986,735985000,Diabetes self management plan (record artifact),714628002,Prediabetes (finding)
+d1838618-2a96-9761-6fbd-b93ffc20c1fa,2016-09-19,2016-10-05,d1838618-2a96-9761-0b8d-89a92a022bcc,d1838618-2a96-9761-c6f3-e6e28ad28874,53950000,Respiratory therapy (procedure),,
+d1838618-2a96-9761-3a47-9048b0a33654,2019-05-31,2019-06-15,d1838618-2a96-9761-0b8d-89a92a022bcc,d1838618-2a96-9761-f264-fc5e5b3d5dba,773513001,Physiotherapy care plan (record artifact),44465007,Sprain of ankle (disorder)
+d1838618-2a96-9761-fcb6-8b7e0d6a1e19,2022-02-23,2022-06-06,d1838618-2a96-9761-0b8d-89a92a022bcc,d1838618-2a96-9761-b3fa-dbf86d4b53a7,385691007,Fracture care (regime/therapy),65966004,Fracture of forearm (disorder)
+d1838618-2a96-9761-cd00-ae450041eed6,2023-09-30,,d1838618-2a96-9761-0b8d-89a92a022bcc,d1838618-2a96-9761-62df-62710a02c54f,736690008,Dialysis care plan (record artifact),,
