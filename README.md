@@ -1,6 +1,12 @@
-# Healthcare Data Warehouse
+# Healthcare Data Warehouse using Medallion Architecture & Dimensional Modeling
 
-A healthcare analytics platform built using PostgreSQL and Medallion Architecture principles to transform raw healthcare operational data into trusted, analytics-ready reporting datasets.
+## Executive Summary
+
+This project implements a modern healthcare data warehouse using Medallion Architecture and dimensional modeling to transform raw synthetic EHR data (Synthea) into analytics-ready reporting datasets.
+
+It simulates a real-world healthcare analytics platform where operational data is progressively refined through Bronze (RAW), Silver (STAGING), Gold (CURATED), and Reporting Mart layers.
+
+The final output is a Galaxy schema-based dimensional model enabling healthcare analytics across patients, encounters, providers, and claims.
 
 ---
 
@@ -19,6 +25,16 @@ The solution applies data engineering, dimensional modeling, data quality, and h
 * Payers
 
 The warehouse transforms raw source data into trusted business datasets through a layered architecture and centralized business-rule enforcement.
+
+---
+## Why Medallion Architecture?
+
+Healthcare data is inherently fragmented, inconsistent, and governed by strict validation requirements. The Medallion architecture was chosen to:
+
+- Preserve raw source fidelity (auditability)
+- Enable structured data quality enforcement
+- Separate technical and business transformations
+- Support scalable analytical modeling in downstream layers
 
 ---
 
@@ -98,6 +114,7 @@ The reporting layer follows a Galaxy Schema design.
 * Encounter-to-claim linkage
 * Provider dimension flattened with organization attributes
 * Analytics-ready healthcare reporting model
+* The reporting mart follows a Galaxy schema design, enabling multiple fact tables (encounters, claims) to share conformed dimensions such as patient, provider, and payer.
 
 <img src="diagrams/reporting_mart_model.png" width="1000">
 ---
@@ -114,6 +131,17 @@ The reporting layer follows a Galaxy Schema design.
 | Reporting Design     | Galaxy Schema                        |
 | Documentation        | Markdown                             |
 | Diagramming          | Draw.io                              |
+
+---
+## Analytical Use Cases Enabled
+
+This data model supports:
+
+- Patient-level healthcare journey analysis
+- Encounter-to-claim financial reconciliation
+- Provider performance analytics
+- Payer coverage and claim behavior analysis
+- Healthcare cost trend reporting
 
 ---
 
@@ -171,7 +199,7 @@ As a result:
 * Coverage modeling was identified as a future enhancement
 * An architecture decision was formally documented
 
-This represents a real-world example of source-system analysis influencing dimensional model design.
+This highlights real-world healthcare data modeling challenges where source systems do not align directly with analytical assumptions.
 
 ---
 
